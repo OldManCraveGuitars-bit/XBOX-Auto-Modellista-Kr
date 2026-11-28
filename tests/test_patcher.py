@@ -33,7 +33,7 @@ class PatcherTests(unittest.TestCase):
         self.assertEqual(result.returncode, 0, result.stderr)
         def entry(p):
             return dict(size=p.stat().st_size, sha256=patcher.digest(p))
-        self.manifest = dict(format=1, version='0.95', game='Auto Modellista (Xbox)',
+        self.manifest = dict(format=1, version='0.96', game='Auto Modellista (Xbox)',
             source=entry(self.source), target=entry(self.target),
             patch=dict(path='translation.xdelta', **entry(self.payload / 'translation.xdelta')),
             decoder=dict(path='xdelta3.exe', **entry(self.payload / 'xdelta3.exe')),

@@ -1,0 +1,700 @@
+{
+  "passed": true,
+  "all_three_copies": true,
+  "art_checks": [
+    {
+      "member": "demo66_xu.bin",
+      "both_original_badge_borders_identical": true
+    },
+    {
+      "member": "demo3F_xu.bin",
+      "original_shop_brand_below_engine_caption_identical": true
+    },
+    {
+      "member": "demo1A_xu.bin",
+      "sticker_yes_no_size": 18,
+      "original_art_untouched_by_unused_caption_cell": true,
+      "complete_native_uv": true,
+      "right_anchor_identical": true
+    },
+    {
+      "member": "demo1A_xu.bin",
+      "texture": 0,
+      "region": [
+        96,
+        112,
+        64,
+        32
+      ],
+      "original_visible_art_palette_indices_identical": true
+    },
+    {
+      "member": "demo1A_xu.bin",
+      "texture": 0,
+      "region": [
+        128,
+        160,
+        128,
+        32
+      ],
+      "original_visible_art_palette_indices_identical": true
+    },
+    {
+      "member": "demo1A_xu.bin",
+      "texture": 0,
+      "region": [
+        48,
+        192,
+        48,
+        64
+      ],
+      "original_visible_art_palette_indices_identical": true
+    },
+    {
+      "member": "demo1A_xu.bin",
+      "texture": 0,
+      "region": [
+        0,
+        208,
+        48,
+        32
+      ],
+      "original_visible_art_palette_indices_identical": true
+    },
+    {
+      "member": "demo65_xu.bin",
+      "texture": 3,
+      "region": [
+        160,
+        234,
+        32,
+        22
+      ],
+      "original_visible_art_palette_indices_identical": true
+    },
+    {
+      "member": "demo65_xu.bin",
+      "texture": 3,
+      "region": [
+        0,
+        236,
+        128,
+        20
+      ],
+      "original_visible_art_palette_indices_identical": true
+    },
+    {
+      "member": "demo26_xu.bin",
+      "texture": 7,
+      "clean_original_tyres_reused": true,
+      "background_complete": true,
+      "packed_matches_layers": true
+    },
+    {
+      "member": "demo01_xu.bin",
+      "texture": 1,
+      "original_frame_and_a_logo_identical": true,
+      "wordmark_only_region": [
+        138,
+        232,
+        110,
+        16
+      ]
+    },
+    {
+      "member": "demo01e_xu.bin",
+      "texture": 1,
+      "original_frame_and_a_logo_identical": true,
+      "wordmark_only_region": [
+        138,
+        232,
+        110,
+        16
+      ]
+    },
+    {
+      "member": "demo66_xj.bin",
+      "both_original_badge_borders_identical": true
+    },
+    {
+      "member": "demo3F_xj.bin",
+      "original_shop_brand_below_engine_caption_identical": true
+    },
+    {
+      "member": "demo1A_xj.bin",
+      "sticker_yes_no_size": 18,
+      "original_art_untouched_by_unused_caption_cell": true,
+      "complete_native_uv": true,
+      "right_anchor_identical": true
+    },
+    {
+      "member": "demo1A_xj.bin",
+      "texture": 0,
+      "region": [
+        96,
+        112,
+        64,
+        32
+      ],
+      "original_visible_art_palette_indices_identical": true
+    },
+    {
+      "member": "demo1A_xj.bin",
+      "texture": 0,
+      "region": [
+        128,
+        160,
+        128,
+        32
+      ],
+      "original_visible_art_palette_indices_identical": true
+    },
+    {
+      "member": "demo1A_xj.bin",
+      "texture": 0,
+      "region": [
+        48,
+        192,
+        48,
+        64
+      ],
+      "original_visible_art_palette_indices_identical": true
+    },
+    {
+      "member": "demo1A_xj.bin",
+      "texture": 0,
+      "region": [
+        0,
+        208,
+        48,
+        32
+      ],
+      "original_visible_art_palette_indices_identical": true
+    },
+    {
+      "member": "demo65_xj.bin",
+      "texture": 3,
+      "region": [
+        160,
+        234,
+        32,
+        22
+      ],
+      "original_visible_art_palette_indices_identical": true
+    },
+    {
+      "member": "demo65_xj.bin",
+      "texture": 3,
+      "region": [
+        0,
+        236,
+        128,
+        20
+      ],
+      "original_visible_art_palette_indices_identical": true
+    },
+    {
+      "member": "demo26_xj.bin",
+      "texture": 7,
+      "clean_original_tyres_reused": true,
+      "background_complete": true,
+      "packed_matches_layers": true
+    },
+    {
+      "member": "demo01_xj.bin",
+      "texture": 1,
+      "original_frame_and_a_logo_identical": true,
+      "wordmark_only_region": [
+        138,
+        232,
+        110,
+        16
+      ]
+    },
+    {
+      "member": "demo01e_xj.bin",
+      "texture": 1,
+      "original_frame_and_a_logo_identical": true,
+      "wordmark_only_region": [
+        138,
+        232,
+        110,
+        16
+      ]
+    },
+    {
+      "member": "demo66_xp.bin",
+      "both_original_badge_borders_identical": true
+    },
+    {
+      "member": "demo3F_xp.bin",
+      "original_shop_brand_below_engine_caption_identical": true
+    },
+    {
+      "member": "demo1A_xp.bin",
+      "sticker_yes_no_size": 18,
+      "original_art_untouched_by_unused_caption_cell": true,
+      "complete_native_uv": true,
+      "right_anchor_identical": true
+    },
+    {
+      "member": "demo1A_xp.bin",
+      "texture": 0,
+      "region": [
+        96,
+        112,
+        64,
+        32
+      ],
+      "original_visible_art_palette_indices_identical": true
+    },
+    {
+      "member": "demo1A_xp.bin",
+      "texture": 0,
+      "region": [
+        128,
+        160,
+        128,
+        32
+      ],
+      "original_visible_art_palette_indices_identical": true
+    },
+    {
+      "member": "demo1A_xp.bin",
+      "texture": 0,
+      "region": [
+        48,
+        192,
+        48,
+        64
+      ],
+      "original_visible_art_palette_indices_identical": true
+    },
+    {
+      "member": "demo1A_xp.bin",
+      "texture": 0,
+      "region": [
+        0,
+        208,
+        48,
+        32
+      ],
+      "original_visible_art_palette_indices_identical": true
+    },
+    {
+      "member": "demo65_xp.bin",
+      "texture": 3,
+      "region": [
+        160,
+        234,
+        32,
+        22
+      ],
+      "original_visible_art_palette_indices_identical": true
+    },
+    {
+      "member": "demo65_xp.bin",
+      "texture": 3,
+      "region": [
+        0,
+        236,
+        128,
+        20
+      ],
+      "original_visible_art_palette_indices_identical": true
+    },
+    {
+      "member": "demo26_xp.bin",
+      "texture": 7,
+      "clean_original_tyres_reused": true,
+      "background_complete": true,
+      "packed_matches_layers": true
+    },
+    {
+      "member": "demo01_xp.bin",
+      "texture": 1,
+      "original_frame_and_a_logo_identical": true,
+      "wordmark_only_region": [
+        138,
+        232,
+        110,
+        16
+      ]
+    },
+    {
+      "member": "demo01e_xp.bin",
+      "texture": 1,
+      "original_frame_and_a_logo_identical": true,
+      "wordmark_only_region": [
+        138,
+        232,
+        110,
+        16
+      ]
+    }
+  ],
+  "reference_font_height_checks": [
+    {
+      "member": "demo1A_xu.bin",
+      "source": "sample",
+      "text": "샘플",
+      "source_ink_height": 14,
+      "korean_ink_height": 14.75,
+      "font": "Noto Sans KR Bold",
+      "size": 16,
+      "height_difference": 0.75
+    },
+    {
+      "member": "demo1A_xu.bin",
+      "source": "load",
+      "text": "로드",
+      "source_ink_height": 14,
+      "korean_ink_height": 12.5,
+      "font": "Noto Sans KR Bold",
+      "size": 16,
+      "height_difference": -1.5
+    },
+    {
+      "member": "demo1A_xu.bin",
+      "source": "save",
+      "text": "저장",
+      "source_ink_height": 14,
+      "korean_ink_height": 15.0,
+      "font": "Noto Sans KR Bold",
+      "size": 16,
+      "height_difference": 1.0
+    },
+    {
+      "member": "demo1A_xu.bin",
+      "source": "exit",
+      "text": "나가기",
+      "source_ink_height": 14,
+      "korean_ink_height": 15.0,
+      "font": "Noto Sans KR Bold",
+      "size": 16,
+      "height_difference": 1.0
+    },
+    {
+      "member": "demo1A_xu.bin",
+      "source": "toolbox",
+      "text": "도구함",
+      "source_ink_height": 13,
+      "korean_ink_height": 12.25,
+      "font": "Noto Sans KR Bold",
+      "size": 13,
+      "height_difference": -0.75
+    },
+    {
+      "member": "demo1A_xu.bin",
+      "source": "size",
+      "text": "크기",
+      "source_ink_height": 9,
+      "korean_ink_height": 12.25,
+      "font": "Noto Sans KR Bold",
+      "size": 13,
+      "height_difference": 3.25
+    },
+    {
+      "member": "demo1A_xu.bin",
+      "source": "zoomup",
+      "text": "확대",
+      "source_ink_height": 12,
+      "korean_ink_height": 12.25,
+      "font": "Noto Sans KR Bold",
+      "size": 13,
+      "height_difference": 0.25
+    },
+    {
+      "member": "demo1A_xu.bin",
+      "source": "zoom out",
+      "text": "축소",
+      "source_ink_height": 12,
+      "korean_ink_height": 12.25,
+      "font": "Noto Sans KR Bold",
+      "size": 13,
+      "height_difference": 0.25
+    },
+    {
+      "member": "demo15_xu.bin",
+      "source": "random:",
+      "text": "무작위:",
+      "source_ink_height": 21,
+      "korean_ink_height": 18.75,
+      "font": "Noto Sans KR Bold",
+      "size": 20,
+      "height_difference": -2.25
+    },
+    {
+      "member": "demo15_xu.bin",
+      "source": "clear:",
+      "text": "지우기:",
+      "source_ink_height": 20,
+      "korean_ink_height": 18.75,
+      "font": "Noto Sans KR Bold",
+      "size": 20,
+      "height_difference": -1.25
+    },
+    {
+      "member": "demo3F_xu.bin",
+      "source": "change engine",
+      "text": "엔진 교체",
+      "source_ink_height": 30,
+      "korean_ink_height": 29.75,
+      "font": "Noto Sans KR Bold",
+      "size": 32,
+      "height_difference": -0.25
+    },
+    {
+      "member": "demo65_xu.bin",
+      "source": "register",
+      "text": "등록",
+      "source_ink_height": 18,
+      "korean_ink_height": 14.75,
+      "font": "Noto Sans KR Bold",
+      "size": 16,
+      "height_difference": -3.25
+    },
+    {
+      "member": "demo1A_xj.bin",
+      "source": "sample",
+      "text": "샘플",
+      "source_ink_height": 14,
+      "korean_ink_height": 14.75,
+      "font": "Noto Sans KR Bold",
+      "size": 16,
+      "height_difference": 0.75
+    },
+    {
+      "member": "demo1A_xj.bin",
+      "source": "load",
+      "text": "로드",
+      "source_ink_height": 14,
+      "korean_ink_height": 12.5,
+      "font": "Noto Sans KR Bold",
+      "size": 16,
+      "height_difference": -1.5
+    },
+    {
+      "member": "demo1A_xj.bin",
+      "source": "save",
+      "text": "저장",
+      "source_ink_height": 14,
+      "korean_ink_height": 15.0,
+      "font": "Noto Sans KR Bold",
+      "size": 16,
+      "height_difference": 1.0
+    },
+    {
+      "member": "demo1A_xj.bin",
+      "source": "exit",
+      "text": "나가기",
+      "source_ink_height": 14,
+      "korean_ink_height": 15.0,
+      "font": "Noto Sans KR Bold",
+      "size": 16,
+      "height_difference": 1.0
+    },
+    {
+      "member": "demo1A_xj.bin",
+      "source": "toolbox",
+      "text": "도구함",
+      "source_ink_height": 13,
+      "korean_ink_height": 12.25,
+      "font": "Noto Sans KR Bold",
+      "size": 13,
+      "height_difference": -0.75
+    },
+    {
+      "member": "demo1A_xj.bin",
+      "source": "size",
+      "text": "크기",
+      "source_ink_height": 9,
+      "korean_ink_height": 12.25,
+      "font": "Noto Sans KR Bold",
+      "size": 13,
+      "height_difference": 3.25
+    },
+    {
+      "member": "demo1A_xj.bin",
+      "source": "zoomup",
+      "text": "확대",
+      "source_ink_height": 12,
+      "korean_ink_height": 12.25,
+      "font": "Noto Sans KR Bold",
+      "size": 13,
+      "height_difference": 0.25
+    },
+    {
+      "member": "demo1A_xj.bin",
+      "source": "zoom out",
+      "text": "축소",
+      "source_ink_height": 12,
+      "korean_ink_height": 12.25,
+      "font": "Noto Sans KR Bold",
+      "size": 13,
+      "height_difference": 0.25
+    },
+    {
+      "member": "demo15_xj.bin",
+      "source": "random:",
+      "text": "무작위:",
+      "source_ink_height": 21,
+      "korean_ink_height": 18.75,
+      "font": "Noto Sans KR Bold",
+      "size": 20,
+      "height_difference": -2.25
+    },
+    {
+      "member": "demo15_xj.bin",
+      "source": "clear:",
+      "text": "지우기:",
+      "source_ink_height": 20,
+      "korean_ink_height": 18.75,
+      "font": "Noto Sans KR Bold",
+      "size": 20,
+      "height_difference": -1.25
+    },
+    {
+      "member": "demo3F_xj.bin",
+      "source": "change engine",
+      "text": "엔진 교체",
+      "source_ink_height": 30,
+      "korean_ink_height": 29.75,
+      "font": "Noto Sans KR Bold",
+      "size": 32,
+      "height_difference": -0.25
+    },
+    {
+      "member": "demo65_xj.bin",
+      "source": "register",
+      "text": "등록",
+      "source_ink_height": 17,
+      "korean_ink_height": 14.75,
+      "font": "Noto Sans KR Bold",
+      "size": 16,
+      "height_difference": -2.25
+    },
+    {
+      "member": "demo1A_xp.bin",
+      "source": "sample",
+      "text": "샘플",
+      "source_ink_height": 14,
+      "korean_ink_height": 14.75,
+      "font": "Noto Sans KR Bold",
+      "size": 16,
+      "height_difference": 0.75
+    },
+    {
+      "member": "demo1A_xp.bin",
+      "source": "load",
+      "text": "로드",
+      "source_ink_height": 14,
+      "korean_ink_height": 12.5,
+      "font": "Noto Sans KR Bold",
+      "size": 16,
+      "height_difference": -1.5
+    },
+    {
+      "member": "demo1A_xp.bin",
+      "source": "save",
+      "text": "저장",
+      "source_ink_height": 14,
+      "korean_ink_height": 15.0,
+      "font": "Noto Sans KR Bold",
+      "size": 16,
+      "height_difference": 1.0
+    },
+    {
+      "member": "demo1A_xp.bin",
+      "source": "exit",
+      "text": "나가기",
+      "source_ink_height": 14,
+      "korean_ink_height": 15.0,
+      "font": "Noto Sans KR Bold",
+      "size": 16,
+      "height_difference": 1.0
+    },
+    {
+      "member": "demo1A_xp.bin",
+      "source": "toolbox",
+      "text": "도구함",
+      "source_ink_height": 13,
+      "korean_ink_height": 12.25,
+      "font": "Noto Sans KR Bold",
+      "size": 13,
+      "height_difference": -0.75
+    },
+    {
+      "member": "demo1A_xp.bin",
+      "source": "size",
+      "text": "크기",
+      "source_ink_height": 9,
+      "korean_ink_height": 12.25,
+      "font": "Noto Sans KR Bold",
+      "size": 13,
+      "height_difference": 3.25
+    },
+    {
+      "member": "demo1A_xp.bin",
+      "source": "zoomup",
+      "text": "확대",
+      "source_ink_height": 12,
+      "korean_ink_height": 12.25,
+      "font": "Noto Sans KR Bold",
+      "size": 13,
+      "height_difference": 0.25
+    },
+    {
+      "member": "demo1A_xp.bin",
+      "source": "zoom out",
+      "text": "축소",
+      "source_ink_height": 12,
+      "korean_ink_height": 12.25,
+      "font": "Noto Sans KR Bold",
+      "size": 13,
+      "height_difference": 0.25
+    },
+    {
+      "member": "demo15_xp.bin",
+      "source": "random:",
+      "text": "무작위:",
+      "source_ink_height": 21,
+      "korean_ink_height": 18.75,
+      "font": "Noto Sans KR Bold",
+      "size": 20,
+      "height_difference": -2.25
+    },
+    {
+      "member": "demo15_xp.bin",
+      "source": "clear:",
+      "text": "지우기:",
+      "source_ink_height": 20,
+      "korean_ink_height": 18.75,
+      "font": "Noto Sans KR Bold",
+      "size": 20,
+      "height_difference": -1.25
+    },
+    {
+      "member": "demo3F_xp.bin",
+      "source": "change engine",
+      "text": "엔진 교체",
+      "source_ink_height": 30,
+      "korean_ink_height": 29.75,
+      "font": "Noto Sans KR Bold",
+      "size": 32,
+      "height_difference": -0.25
+    },
+    {
+      "member": "demo65_xp.bin",
+      "source": "register",
+      "text": "등록",
+      "source_ink_height": 18,
+      "korean_ink_height": 14.75,
+      "font": "Noto Sans KR Bold",
+      "size": 16,
+      "height_difference": -3.25
+    }
+  ],
+  "uniform_course_style": "Noto Sans KR Bold 18, fixed width .88; compact 18 px rows uniformly use size 13",
+  "no_physical_console_test": true
+}

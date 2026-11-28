@@ -1,0 +1,4932 @@
+{
+  "passed": true,
+  "version": "0.96",
+  "disc_files": 514,
+  "changed_disc_files": [
+    "src/afs/afs01_xj.afs",
+    "src/afs/afs01_xp.afs",
+    "src/afs/afs01_xu.afs"
+  ],
+  "changed_members": {
+    "xu": [
+      "demo01_xu.bin",
+      "demo03_xu.bin",
+      "demo04_xu.bin",
+      "demo05_xu.bin",
+      "demo07_xu.bin",
+      "demo14_xu.bin",
+      "demo1A_xu.bin",
+      "demo2C_xu.bin",
+      "demo15_xu.bin",
+      "demo41_xu.bin",
+      "demo43_xu.bin",
+      "demo44_xu.bin",
+      "demo46_xu.bin",
+      "demo60_xu.bin",
+      "demo61_xu.bin",
+      "demo62_xu.bin",
+      "demo63_xu.bin",
+      "demo20_xu.bin",
+      "gr_item00_xu.bin",
+      "demo21_xu.bin",
+      "demo64_xu.bin",
+      "demo40_xu.bin",
+      "demo42_xu.bin",
+      "demo6e_xu.bin",
+      "demo26_xu.bin",
+      "demo27_xu.bin",
+      "demo29_xu.bin",
+      "demo28_xu.bin",
+      "demo23_xu.bin",
+      "demo2B_xu.bin",
+      "demo01e_xu.bin",
+      "demo03e_xu.bin",
+      "demo65_xu.bin",
+      "demo17_xu.bin",
+      "demo24_xu.bin",
+      "demo07e_xu.bin",
+      "demo51_xu.bin",
+      "demo25_xu.bin",
+      "demo22_xu.bin",
+      "demo2D_xu.bin",
+      "demo35_xu.bin",
+      "demo6D_xu.bin",
+      "demo66_xu.bin",
+      "demo30_xu.bin",
+      "demo31_xu.bin",
+      "demo32_xu.bin",
+      "demo3F_xu.bin",
+      "demo2E_xu.bin",
+      "demo05e_xu.bin",
+      "demo47_xu.bin",
+      "demo36_xu.bin"
+    ],
+    "xj": [
+      "demo01_xj.bin",
+      "demo03_xj.bin",
+      "demo04_xj.bin",
+      "demo05_xj.bin",
+      "demo07_xj.bin",
+      "demo14_xj.bin",
+      "demo1A_xj.bin",
+      "demo2C_xj.bin",
+      "demo15_xj.bin",
+      "demo41_xj.bin",
+      "demo43_xj.bin",
+      "demo44_xj.bin",
+      "demo46_xj.bin",
+      "demo60_xj.bin",
+      "demo61_xj.bin",
+      "demo62_xj.bin",
+      "demo63_xj.bin",
+      "demo20_xj.bin",
+      "gr_item00_xj.bin",
+      "demo21_xj.bin",
+      "demo64_xj.bin",
+      "demo40_xj.bin",
+      "demo42_xj.bin",
+      "demo6e_xj.bin",
+      "demo26_xj.bin",
+      "demo27_xj.bin",
+      "demo29_xj.bin",
+      "demo28_xj.bin",
+      "demo23_xj.bin",
+      "demo2B_xj.bin",
+      "demo01e_xj.bin",
+      "demo03e_xj.bin",
+      "demo65_xj.bin",
+      "demo17_xj.bin",
+      "demo24_xj.bin",
+      "demo07e_xj.bin",
+      "demo51_xj.bin",
+      "demo25_xj.bin",
+      "demo22_xj.bin",
+      "demo2D_xj.bin",
+      "demo35_xj.bin",
+      "demo6D_xj.bin",
+      "demo66_xj.bin",
+      "demo30_xj.bin",
+      "demo31_xj.bin",
+      "demo32_xj.bin",
+      "demo3F_xj.bin",
+      "demo2E_xj.bin",
+      "demo05e_xj.bin",
+      "demo47_xj.bin",
+      "demo36_xj.bin"
+    ],
+    "xp": [
+      "demo01_xp.bin",
+      "demo03_xp.bin",
+      "demo04_xp.bin",
+      "demo05_xp.bin",
+      "demo07_xp.bin",
+      "demo14_xp.bin",
+      "demo1A_xp.bin",
+      "demo2C_xp.bin",
+      "demo15_xp.bin",
+      "demo41_xp.bin",
+      "demo43_xp.bin",
+      "demo44_xp.bin",
+      "demo46_xp.bin",
+      "demo60_xp.bin",
+      "demo61_xp.bin",
+      "demo62_xp.bin",
+      "demo63_xp.bin",
+      "demo20_xp.bin",
+      "gr_item00_xp.bin",
+      "demo21_xp.bin",
+      "demo64_xp.bin",
+      "demo40_xp.bin",
+      "demo42_xp.bin",
+      "demo6e_xp.bin",
+      "demo26_xp.bin",
+      "demo27_xp.bin",
+      "demo29_xp.bin",
+      "demo28_xp.bin",
+      "demo23_xp.bin",
+      "demo2B_xp.bin",
+      "demo01e_xp.bin",
+      "demo03e_xp.bin",
+      "demo65_xp.bin",
+      "demo17_xp.bin",
+      "demo24_xp.bin",
+      "demo07e_xp.bin",
+      "demo51_xp.bin",
+      "demo25_xp.bin",
+      "demo22_xp.bin",
+      "demo2D_xp.bin",
+      "demo35_xp.bin",
+      "demo6D_xp.bin",
+      "demo66_xp.bin",
+      "demo30_xp.bin",
+      "demo31_xp.bin",
+      "demo32_xp.bin",
+      "demo3F_xp.bin",
+      "demo2E_xp.bin",
+      "demo05e_xp.bin",
+      "demo47_xp.bin",
+      "demo36_xp.bin"
+    ]
+  },
+  "modified_model_copies": 153,
+  "unchanged_disc_files": 511,
+  "xbe_sha256": "7aee2c109b9e105c066f78374b270e4a409fbce4c958868269e47dc8e243123b",
+  "executable_fonts_and_non_ui_files_identical_to_v095": true,
+  "model_scope_checks": [
+    {
+      "member": "demo01_xu.bin",
+      "changed_textures": [
+        1
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo03_xu.bin",
+      "changed_textures": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo04_xu.bin",
+      "changed_textures": [
+        3,
+        4,
+        6
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo05_xu.bin",
+      "changed_textures": [
+        0,
+        2
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo07_xu.bin",
+      "changed_textures": [
+        2,
+        3
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo14_xu.bin",
+      "changed_textures": [
+        0,
+        2
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo1A_xu.bin",
+      "changed_textures": [
+        0,
+        1
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": "sticker No caption"
+    },
+    {
+      "member": "demo2C_xu.bin",
+      "changed_textures": [
+        1
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo15_xu.bin",
+      "changed_textures": [
+        0,
+        1
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo41_xu.bin",
+      "changed_textures": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo43_xu.bin",
+      "changed_textures": [
+        0
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo44_xu.bin",
+      "changed_textures": [
+        0,
+        1
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo46_xu.bin",
+      "changed_textures": [
+        0,
+        2,
+        3
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo60_xu.bin",
+      "changed_textures": [
+        0,
+        2,
+        3,
+        4,
+        5
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo61_xu.bin",
+      "changed_textures": [
+        0,
+        1,
+        2
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo62_xu.bin",
+      "changed_textures": [
+        6
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo63_xu.bin",
+      "changed_textures": [
+        1
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo20_xu.bin",
+      "changed_textures": [
+        0
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "gr_item00_xu.bin",
+      "changed_textures": [
+        0,
+        1,
+        2
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo21_xu.bin",
+      "changed_textures": [
+        0
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo64_xu.bin",
+      "changed_textures": [
+        1,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": "dense regulation caption"
+    },
+    {
+      "member": "demo40_xu.bin",
+      "changed_textures": [
+        0
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo42_xu.bin",
+      "changed_textures": [
+        1,
+        2
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo6e_xu.bin",
+      "changed_textures": [
+        0,
+        1,
+        2
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo26_xu.bin",
+      "changed_textures": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo27_xu.bin",
+      "changed_textures": [
+        2,
+        3
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo29_xu.bin",
+      "changed_textures": [
+        3,
+        6
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo28_xu.bin",
+      "changed_textures": [
+        0,
+        1
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo23_xu.bin",
+      "changed_textures": [
+        3,
+        4,
+        6
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo2B_xu.bin",
+      "changed_textures": [
+        0
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo01e_xu.bin",
+      "changed_textures": [
+        1,
+        7
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo03e_xu.bin",
+      "changed_textures": [
+        0,
+        1,
+        2
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo65_xu.bin",
+      "changed_textures": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo17_xu.bin",
+      "changed_textures": [
+        0,
+        2
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo24_xu.bin",
+      "changed_textures": [
+        0,
+        1,
+        3
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo07e_xu.bin",
+      "changed_textures": [
+        3,
+        4
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo51_xu.bin",
+      "changed_textures": [
+        1,
+        2
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo25_xu.bin",
+      "changed_textures": [
+        0,
+        1,
+        9
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo22_xu.bin",
+      "changed_textures": [
+        0
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo2D_xu.bin",
+      "changed_textures": [
+        0,
+        1,
+        3
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo35_xu.bin",
+      "changed_textures": [
+        3,
+        4,
+        6
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo6D_xu.bin",
+      "changed_textures": [
+        1,
+        2
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo66_xu.bin",
+      "changed_textures": [
+        0
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo30_xu.bin",
+      "changed_textures": [
+        6,
+        7
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo31_xu.bin",
+      "changed_textures": [
+        5
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo32_xu.bin",
+      "changed_textures": [
+        2,
+        3
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo3F_xu.bin",
+      "changed_textures": [
+        5
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo2E_xu.bin",
+      "changed_textures": [
+        0
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo05e_xu.bin",
+      "changed_textures": [
+        0,
+        2
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo47_xu.bin",
+      "changed_textures": [
+        0
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo36_xu.bin",
+      "changed_textures": [
+        1,
+        2
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo01_xj.bin",
+      "changed_textures": [
+        1
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo03_xj.bin",
+      "changed_textures": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo04_xj.bin",
+      "changed_textures": [
+        3,
+        4,
+        6
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo05_xj.bin",
+      "changed_textures": [
+        0,
+        2
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo07_xj.bin",
+      "changed_textures": [
+        2,
+        3
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo14_xj.bin",
+      "changed_textures": [
+        0,
+        2
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo1A_xj.bin",
+      "changed_textures": [
+        0,
+        1
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": "sticker No caption"
+    },
+    {
+      "member": "demo2C_xj.bin",
+      "changed_textures": [
+        1
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo15_xj.bin",
+      "changed_textures": [
+        0,
+        1
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo41_xj.bin",
+      "changed_textures": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo43_xj.bin",
+      "changed_textures": [
+        0
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo44_xj.bin",
+      "changed_textures": [
+        0,
+        1
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo46_xj.bin",
+      "changed_textures": [
+        0,
+        2,
+        3
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo60_xj.bin",
+      "changed_textures": [
+        0,
+        2,
+        3,
+        4,
+        5
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo61_xj.bin",
+      "changed_textures": [
+        0,
+        1,
+        2
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo62_xj.bin",
+      "changed_textures": [
+        6
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo63_xj.bin",
+      "changed_textures": [
+        1
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo20_xj.bin",
+      "changed_textures": [
+        0
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "gr_item00_xj.bin",
+      "changed_textures": [
+        0,
+        1,
+        2
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo21_xj.bin",
+      "changed_textures": [
+        0
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo64_xj.bin",
+      "changed_textures": [
+        1,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": "dense regulation caption"
+    },
+    {
+      "member": "demo40_xj.bin",
+      "changed_textures": [
+        0
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo42_xj.bin",
+      "changed_textures": [
+        1,
+        2
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo6e_xj.bin",
+      "changed_textures": [
+        0,
+        1,
+        2
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo26_xj.bin",
+      "changed_textures": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo27_xj.bin",
+      "changed_textures": [
+        2,
+        3
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo29_xj.bin",
+      "changed_textures": [
+        3,
+        6
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo28_xj.bin",
+      "changed_textures": [
+        0,
+        1
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo23_xj.bin",
+      "changed_textures": [
+        3,
+        4,
+        6
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo2B_xj.bin",
+      "changed_textures": [
+        0
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo01e_xj.bin",
+      "changed_textures": [
+        1,
+        7
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo03e_xj.bin",
+      "changed_textures": [
+        0,
+        1,
+        2
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo65_xj.bin",
+      "changed_textures": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo17_xj.bin",
+      "changed_textures": [
+        0,
+        2
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo24_xj.bin",
+      "changed_textures": [
+        0,
+        1,
+        3
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo07e_xj.bin",
+      "changed_textures": [
+        3,
+        4
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo51_xj.bin",
+      "changed_textures": [
+        1,
+        2
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo25_xj.bin",
+      "changed_textures": [
+        0,
+        1,
+        9
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo22_xj.bin",
+      "changed_textures": [
+        0
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo2D_xj.bin",
+      "changed_textures": [
+        0,
+        1,
+        3
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo35_xj.bin",
+      "changed_textures": [
+        3,
+        4,
+        6
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo6D_xj.bin",
+      "changed_textures": [
+        1,
+        2
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo66_xj.bin",
+      "changed_textures": [
+        0
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo30_xj.bin",
+      "changed_textures": [
+        6,
+        7
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo31_xj.bin",
+      "changed_textures": [
+        5
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo32_xj.bin",
+      "changed_textures": [
+        2,
+        3
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo3F_xj.bin",
+      "changed_textures": [
+        5
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo2E_xj.bin",
+      "changed_textures": [
+        0
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo05e_xj.bin",
+      "changed_textures": [
+        0,
+        2
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo47_xj.bin",
+      "changed_textures": [
+        0
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo36_xj.bin",
+      "changed_textures": [
+        1,
+        2
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo01_xp.bin",
+      "changed_textures": [
+        1
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo03_xp.bin",
+      "changed_textures": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo04_xp.bin",
+      "changed_textures": [
+        3,
+        4,
+        6
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo05_xp.bin",
+      "changed_textures": [
+        0,
+        2
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo07_xp.bin",
+      "changed_textures": [
+        2,
+        3
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo14_xp.bin",
+      "changed_textures": [
+        0,
+        2
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo1A_xp.bin",
+      "changed_textures": [
+        0,
+        1
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": "sticker No caption"
+    },
+    {
+      "member": "demo2C_xp.bin",
+      "changed_textures": [
+        1
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo15_xp.bin",
+      "changed_textures": [
+        0,
+        1
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo41_xp.bin",
+      "changed_textures": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo43_xp.bin",
+      "changed_textures": [
+        0
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo44_xp.bin",
+      "changed_textures": [
+        0,
+        1
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo46_xp.bin",
+      "changed_textures": [
+        0,
+        2,
+        3
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo60_xp.bin",
+      "changed_textures": [
+        0,
+        2,
+        3,
+        4,
+        5
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo61_xp.bin",
+      "changed_textures": [
+        0,
+        1,
+        2
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo62_xp.bin",
+      "changed_textures": [
+        6
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo63_xp.bin",
+      "changed_textures": [
+        1
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo20_xp.bin",
+      "changed_textures": [
+        0
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "gr_item00_xp.bin",
+      "changed_textures": [
+        0,
+        1,
+        2
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo21_xp.bin",
+      "changed_textures": [
+        0
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo64_xp.bin",
+      "changed_textures": [
+        1,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": "dense regulation caption"
+    },
+    {
+      "member": "demo40_xp.bin",
+      "changed_textures": [
+        0
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo42_xp.bin",
+      "changed_textures": [
+        1,
+        2
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo6e_xp.bin",
+      "changed_textures": [
+        0,
+        1,
+        2
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo26_xp.bin",
+      "changed_textures": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo27_xp.bin",
+      "changed_textures": [
+        2,
+        3
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo29_xp.bin",
+      "changed_textures": [
+        3,
+        6
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo28_xp.bin",
+      "changed_textures": [
+        0,
+        1
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo23_xp.bin",
+      "changed_textures": [
+        3,
+        4,
+        6
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo2B_xp.bin",
+      "changed_textures": [
+        0
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo01e_xp.bin",
+      "changed_textures": [
+        1,
+        7
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo03e_xp.bin",
+      "changed_textures": [
+        0,
+        1,
+        2
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo65_xp.bin",
+      "changed_textures": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo17_xp.bin",
+      "changed_textures": [
+        0,
+        2
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo24_xp.bin",
+      "changed_textures": [
+        0,
+        1,
+        3
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo07e_xp.bin",
+      "changed_textures": [
+        3,
+        4
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo51_xp.bin",
+      "changed_textures": [
+        1,
+        2
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo25_xp.bin",
+      "changed_textures": [
+        0,
+        1,
+        9
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo22_xp.bin",
+      "changed_textures": [
+        0
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo2D_xp.bin",
+      "changed_textures": [
+        0,
+        1,
+        3
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo35_xp.bin",
+      "changed_textures": [
+        3,
+        4,
+        6
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo6D_xp.bin",
+      "changed_textures": [
+        1,
+        2
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo66_xp.bin",
+      "changed_textures": [
+        0
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo30_xp.bin",
+      "changed_textures": [
+        6,
+        7
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo31_xp.bin",
+      "changed_textures": [
+        5
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo32_xp.bin",
+      "changed_textures": [
+        2,
+        3
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo3F_xp.bin",
+      "changed_textures": [
+        5
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo2E_xp.bin",
+      "changed_textures": [
+        0
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo05e_xp.bin",
+      "changed_textures": [
+        0,
+        2
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo47_xp.bin",
+      "changed_textures": [
+        0
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    },
+    {
+      "member": "demo36_xp.bin",
+      "changed_textures": [
+        1,
+        2
+      ],
+      "decoded_size_identical": true,
+      "palettes_headers_materials_and_nontexture_bytes_identical": true,
+      "only_additional_geometry": null
+    }
+  ],
+  "course_rows_checked": 330,
+  "course_checks": [
+    {
+      "member": "demo03_xu.bin",
+      "texture": 2,
+      "text": "미국 더트 트랙",
+      "size": 18
+    },
+    {
+      "member": "demo03_xu.bin",
+      "texture": 2,
+      "text": "미국 스피드웨이",
+      "size": 18
+    },
+    {
+      "member": "demo03_xu.bin",
+      "texture": 2,
+      "text": "스즈카",
+      "size": 18
+    },
+    {
+      "member": "demo03_xu.bin",
+      "texture": 2,
+      "text": "롯코 힐",
+      "size": 18
+    },
+    {
+      "member": "demo03_xu.bin",
+      "texture": 2,
+      "text": "아카기 힐",
+      "size": 18
+    },
+    {
+      "member": "demo03_xu.bin",
+      "texture": 2,
+      "text": "도쿄 1구역",
+      "size": 18
+    },
+    {
+      "member": "demo03_xu.bin",
+      "texture": 2,
+      "text": "도쿄 2구역",
+      "size": 18
+    },
+    {
+      "member": "demo03_xu.bin",
+      "texture": 2,
+      "text": "오사카 고속도로",
+      "size": 18
+    },
+    {
+      "member": "demo03_xu.bin",
+      "texture": 2,
+      "text": "타미야",
+      "size": 18
+    },
+    {
+      "member": "demo03_xu.bin",
+      "texture": 2,
+      "text": "테스트 코스",
+      "size": 18
+    },
+    {
+      "member": "demo05_xu.bin",
+      "texture": 2,
+      "text": "미국 더트 트랙",
+      "size": 18
+    },
+    {
+      "member": "demo05_xu.bin",
+      "texture": 2,
+      "text": "미국 스피드웨이",
+      "size": 18
+    },
+    {
+      "member": "demo05_xu.bin",
+      "texture": 2,
+      "text": "스즈카",
+      "size": 18
+    },
+    {
+      "member": "demo05_xu.bin",
+      "texture": 2,
+      "text": "롯코 힐",
+      "size": 18
+    },
+    {
+      "member": "demo05_xu.bin",
+      "texture": 2,
+      "text": "아카기 힐",
+      "size": 18
+    },
+    {
+      "member": "demo05_xu.bin",
+      "texture": 2,
+      "text": "도쿄 서부",
+      "size": 18
+    },
+    {
+      "member": "demo05_xu.bin",
+      "texture": 2,
+      "text": "도쿄 동부(맑음)",
+      "size": 18
+    },
+    {
+      "member": "demo05_xu.bin",
+      "texture": 2,
+      "text": "도쿄 동부(비)",
+      "size": 18
+    },
+    {
+      "member": "demo05_xu.bin",
+      "texture": 2,
+      "text": "오사카 고속도로",
+      "size": 18
+    },
+    {
+      "member": "demo05_xu.bin",
+      "texture": 2,
+      "text": "타미야",
+      "size": 18
+    },
+    {
+      "member": "demo03e_xu.bin",
+      "texture": 2,
+      "text": "스즈카",
+      "size": 18
+    },
+    {
+      "member": "demo03e_xu.bin",
+      "texture": 2,
+      "text": "롯코 힐",
+      "size": 18
+    },
+    {
+      "member": "demo03e_xu.bin",
+      "texture": 2,
+      "text": "아카기 힐",
+      "size": 18
+    },
+    {
+      "member": "demo03e_xu.bin",
+      "texture": 2,
+      "text": "도쿄 1구역",
+      "size": 18
+    },
+    {
+      "member": "demo03e_xu.bin",
+      "texture": 2,
+      "text": "도쿄 2구역",
+      "size": 18
+    },
+    {
+      "member": "demo03e_xu.bin",
+      "texture": 2,
+      "text": "오사카 고속도로",
+      "size": 18
+    },
+    {
+      "member": "demo03e_xu.bin",
+      "texture": 2,
+      "text": "타미야",
+      "size": 18
+    },
+    {
+      "member": "demo03e_xu.bin",
+      "texture": 2,
+      "text": "테스트 코스",
+      "size": 18
+    },
+    {
+      "member": "demo25_xu.bin",
+      "texture": 0,
+      "text": "스즈카",
+      "size": 18
+    },
+    {
+      "member": "demo25_xu.bin",
+      "texture": 0,
+      "text": "롯코 힐",
+      "size": 18
+    },
+    {
+      "member": "demo25_xu.bin",
+      "texture": 0,
+      "text": "아카기 힐",
+      "size": 18
+    },
+    {
+      "member": "demo25_xu.bin",
+      "texture": 0,
+      "text": "도쿄 서부",
+      "size": 18
+    },
+    {
+      "member": "demo25_xu.bin",
+      "texture": 0,
+      "text": "도쿄 동부(맑음)",
+      "size": 18
+    },
+    {
+      "member": "demo25_xu.bin",
+      "texture": 0,
+      "text": "도쿄 동부(비)",
+      "size": 18
+    },
+    {
+      "member": "demo25_xu.bin",
+      "texture": 0,
+      "text": "오사카 고속도로",
+      "size": 18
+    },
+    {
+      "member": "demo25_xu.bin",
+      "texture": 1,
+      "text": "타미야",
+      "size": 18
+    },
+    {
+      "member": "demo25_xu.bin",
+      "texture": 1,
+      "text": "미국 더트 트랙",
+      "size": 18
+    },
+    {
+      "member": "demo25_xu.bin",
+      "texture": 1,
+      "text": "미국 스피드웨이",
+      "size": 18
+    },
+    {
+      "member": "demo30_xu.bin",
+      "texture": 7,
+      "text": "스즈카",
+      "size": 18
+    },
+    {
+      "member": "demo30_xu.bin",
+      "texture": 7,
+      "text": "롯코 힐",
+      "size": 18
+    },
+    {
+      "member": "demo30_xu.bin",
+      "texture": 7,
+      "text": "아카기 힐",
+      "size": 18
+    },
+    {
+      "member": "demo30_xu.bin",
+      "texture": 7,
+      "text": "도쿄 서부",
+      "size": 18
+    },
+    {
+      "member": "demo30_xu.bin",
+      "texture": 7,
+      "text": "도쿄 동부(맑음)",
+      "size": 18
+    },
+    {
+      "member": "demo30_xu.bin",
+      "texture": 7,
+      "text": "도쿄 동부(비)",
+      "size": 18
+    },
+    {
+      "member": "demo30_xu.bin",
+      "texture": 7,
+      "text": "오사카 고속도로",
+      "size": 18
+    },
+    {
+      "member": "demo30_xu.bin",
+      "texture": 7,
+      "text": "타미야",
+      "size": 18
+    },
+    {
+      "member": "demo30_xu.bin",
+      "texture": 7,
+      "text": "미국 더트 트랙",
+      "size": 18
+    },
+    {
+      "member": "demo30_xu.bin",
+      "texture": 7,
+      "text": "미국 스피드웨이",
+      "size": 18
+    },
+    {
+      "member": "demo05e_xu.bin",
+      "texture": 2,
+      "text": "스즈카",
+      "size": 18
+    },
+    {
+      "member": "demo05e_xu.bin",
+      "texture": 2,
+      "text": "롯코 힐",
+      "size": 18
+    },
+    {
+      "member": "demo05e_xu.bin",
+      "texture": 2,
+      "text": "아카기 힐",
+      "size": 18
+    },
+    {
+      "member": "demo05e_xu.bin",
+      "texture": 2,
+      "text": "도쿄 1구역",
+      "size": 18
+    },
+    {
+      "member": "demo05e_xu.bin",
+      "texture": 2,
+      "text": "도쿄 2구역",
+      "size": 18
+    },
+    {
+      "member": "demo05e_xu.bin",
+      "texture": 2,
+      "text": "오사카 고속도로",
+      "size": 18
+    },
+    {
+      "member": "demo05e_xu.bin",
+      "texture": 2,
+      "text": "타미야",
+      "size": 18
+    },
+    {
+      "member": "demo05e_xu.bin",
+      "texture": 2,
+      "text": "테스트 코스",
+      "size": 18
+    },
+    {
+      "member": "demo36_xu.bin",
+      "texture": 2,
+      "text": "스즈카",
+      "size": 18
+    },
+    {
+      "member": "demo36_xu.bin",
+      "texture": 2,
+      "text": "롯코 힐",
+      "size": 18
+    },
+    {
+      "member": "demo36_xu.bin",
+      "texture": 2,
+      "text": "아카기 힐",
+      "size": 18
+    },
+    {
+      "member": "demo36_xu.bin",
+      "texture": 2,
+      "text": "도쿄 서부",
+      "size": 18
+    },
+    {
+      "member": "demo36_xu.bin",
+      "texture": 2,
+      "text": "도쿄 동부(맑음)",
+      "size": 18
+    },
+    {
+      "member": "demo36_xu.bin",
+      "texture": 2,
+      "text": "도쿄 동부(비)",
+      "size": 18
+    },
+    {
+      "member": "demo36_xu.bin",
+      "texture": 2,
+      "text": "오사카 고속도로",
+      "size": 18
+    },
+    {
+      "member": "demo36_xu.bin",
+      "texture": 2,
+      "text": "타미야",
+      "size": 18
+    },
+    {
+      "member": "demo36_xu.bin",
+      "texture": 2,
+      "text": "미국 더트 트랙",
+      "size": 18
+    },
+    {
+      "member": "demo36_xu.bin",
+      "texture": 2,
+      "text": "미국 스피드웨이",
+      "size": 18
+    },
+    {
+      "member": "demo03_xj.bin",
+      "texture": 2,
+      "text": "미국 더트 트랙",
+      "size": 18
+    },
+    {
+      "member": "demo03_xj.bin",
+      "texture": 2,
+      "text": "미국 스피드웨이",
+      "size": 18
+    },
+    {
+      "member": "demo03_xj.bin",
+      "texture": 2,
+      "text": "스즈카",
+      "size": 18
+    },
+    {
+      "member": "demo03_xj.bin",
+      "texture": 2,
+      "text": "롯코 힐",
+      "size": 18
+    },
+    {
+      "member": "demo03_xj.bin",
+      "texture": 2,
+      "text": "아카기 힐",
+      "size": 18
+    },
+    {
+      "member": "demo03_xj.bin",
+      "texture": 2,
+      "text": "도쿄 1구역",
+      "size": 18
+    },
+    {
+      "member": "demo03_xj.bin",
+      "texture": 2,
+      "text": "도쿄 2구역",
+      "size": 18
+    },
+    {
+      "member": "demo03_xj.bin",
+      "texture": 2,
+      "text": "오사카 고속도로",
+      "size": 18
+    },
+    {
+      "member": "demo03_xj.bin",
+      "texture": 2,
+      "text": "타미야",
+      "size": 18
+    },
+    {
+      "member": "demo03_xj.bin",
+      "texture": 2,
+      "text": "테스트 코스",
+      "size": 18
+    },
+    {
+      "member": "demo05_xj.bin",
+      "texture": 2,
+      "text": "미국 더트 트랙",
+      "size": 18
+    },
+    {
+      "member": "demo05_xj.bin",
+      "texture": 2,
+      "text": "미국 스피드웨이",
+      "size": 18
+    },
+    {
+      "member": "demo05_xj.bin",
+      "texture": 2,
+      "text": "스즈카",
+      "size": 18
+    },
+    {
+      "member": "demo05_xj.bin",
+      "texture": 2,
+      "text": "롯코 힐",
+      "size": 18
+    },
+    {
+      "member": "demo05_xj.bin",
+      "texture": 2,
+      "text": "아카기 힐",
+      "size": 18
+    },
+    {
+      "member": "demo05_xj.bin",
+      "texture": 2,
+      "text": "도쿄 서부",
+      "size": 18
+    },
+    {
+      "member": "demo05_xj.bin",
+      "texture": 2,
+      "text": "도쿄 동부(맑음)",
+      "size": 18
+    },
+    {
+      "member": "demo05_xj.bin",
+      "texture": 2,
+      "text": "도쿄 동부(비)",
+      "size": 18
+    },
+    {
+      "member": "demo05_xj.bin",
+      "texture": 2,
+      "text": "오사카 고속도로",
+      "size": 18
+    },
+    {
+      "member": "demo05_xj.bin",
+      "texture": 2,
+      "text": "타미야",
+      "size": 18
+    },
+    {
+      "member": "demo03e_xj.bin",
+      "texture": 2,
+      "text": "스즈카",
+      "size": 18
+    },
+    {
+      "member": "demo03e_xj.bin",
+      "texture": 2,
+      "text": "롯코 힐",
+      "size": 18
+    },
+    {
+      "member": "demo03e_xj.bin",
+      "texture": 2,
+      "text": "아카기 힐",
+      "size": 18
+    },
+    {
+      "member": "demo03e_xj.bin",
+      "texture": 2,
+      "text": "도쿄 1구역",
+      "size": 18
+    },
+    {
+      "member": "demo03e_xj.bin",
+      "texture": 2,
+      "text": "도쿄 2구역",
+      "size": 18
+    },
+    {
+      "member": "demo03e_xj.bin",
+      "texture": 2,
+      "text": "오사카 고속도로",
+      "size": 18
+    },
+    {
+      "member": "demo03e_xj.bin",
+      "texture": 2,
+      "text": "타미야",
+      "size": 18
+    },
+    {
+      "member": "demo03e_xj.bin",
+      "texture": 2,
+      "text": "테스트 코스",
+      "size": 18
+    },
+    {
+      "member": "demo25_xj.bin",
+      "texture": 0,
+      "text": "스즈카",
+      "size": 18
+    },
+    {
+      "member": "demo25_xj.bin",
+      "texture": 0,
+      "text": "롯코 힐",
+      "size": 18
+    },
+    {
+      "member": "demo25_xj.bin",
+      "texture": 0,
+      "text": "아카기 힐",
+      "size": 18
+    },
+    {
+      "member": "demo25_xj.bin",
+      "texture": 0,
+      "text": "도쿄 서부",
+      "size": 18
+    },
+    {
+      "member": "demo25_xj.bin",
+      "texture": 0,
+      "text": "도쿄 동부(맑음)",
+      "size": 18
+    },
+    {
+      "member": "demo25_xj.bin",
+      "texture": 0,
+      "text": "도쿄 동부(비)",
+      "size": 18
+    },
+    {
+      "member": "demo25_xj.bin",
+      "texture": 0,
+      "text": "오사카 고속도로",
+      "size": 18
+    },
+    {
+      "member": "demo25_xj.bin",
+      "texture": 1,
+      "text": "타미야",
+      "size": 18
+    },
+    {
+      "member": "demo25_xj.bin",
+      "texture": 1,
+      "text": "미국 더트 트랙",
+      "size": 18
+    },
+    {
+      "member": "demo25_xj.bin",
+      "texture": 1,
+      "text": "미국 스피드웨이",
+      "size": 18
+    },
+    {
+      "member": "demo30_xj.bin",
+      "texture": 7,
+      "text": "스즈카",
+      "size": 18
+    },
+    {
+      "member": "demo30_xj.bin",
+      "texture": 7,
+      "text": "롯코 힐",
+      "size": 18
+    },
+    {
+      "member": "demo30_xj.bin",
+      "texture": 7,
+      "text": "아카기 힐",
+      "size": 18
+    },
+    {
+      "member": "demo30_xj.bin",
+      "texture": 7,
+      "text": "도쿄 서부",
+      "size": 18
+    },
+    {
+      "member": "demo30_xj.bin",
+      "texture": 7,
+      "text": "도쿄 동부(맑음)",
+      "size": 18
+    },
+    {
+      "member": "demo30_xj.bin",
+      "texture": 7,
+      "text": "도쿄 동부(비)",
+      "size": 18
+    },
+    {
+      "member": "demo30_xj.bin",
+      "texture": 7,
+      "text": "오사카 고속도로",
+      "size": 18
+    },
+    {
+      "member": "demo30_xj.bin",
+      "texture": 7,
+      "text": "타미야",
+      "size": 18
+    },
+    {
+      "member": "demo30_xj.bin",
+      "texture": 7,
+      "text": "미국 더트 트랙",
+      "size": 18
+    },
+    {
+      "member": "demo30_xj.bin",
+      "texture": 7,
+      "text": "미국 스피드웨이",
+      "size": 18
+    },
+    {
+      "member": "demo05e_xj.bin",
+      "texture": 2,
+      "text": "스즈카",
+      "size": 18
+    },
+    {
+      "member": "demo05e_xj.bin",
+      "texture": 2,
+      "text": "롯코 힐",
+      "size": 18
+    },
+    {
+      "member": "demo05e_xj.bin",
+      "texture": 2,
+      "text": "아카기 힐",
+      "size": 18
+    },
+    {
+      "member": "demo05e_xj.bin",
+      "texture": 2,
+      "text": "도쿄 1구역",
+      "size": 18
+    },
+    {
+      "member": "demo05e_xj.bin",
+      "texture": 2,
+      "text": "도쿄 2구역",
+      "size": 18
+    },
+    {
+      "member": "demo05e_xj.bin",
+      "texture": 2,
+      "text": "오사카 고속도로",
+      "size": 18
+    },
+    {
+      "member": "demo05e_xj.bin",
+      "texture": 2,
+      "text": "타미야",
+      "size": 18
+    },
+    {
+      "member": "demo05e_xj.bin",
+      "texture": 2,
+      "text": "테스트 코스",
+      "size": 18
+    },
+    {
+      "member": "demo36_xj.bin",
+      "texture": 2,
+      "text": "스즈카",
+      "size": 18
+    },
+    {
+      "member": "demo36_xj.bin",
+      "texture": 2,
+      "text": "롯코 힐",
+      "size": 18
+    },
+    {
+      "member": "demo36_xj.bin",
+      "texture": 2,
+      "text": "아카기 힐",
+      "size": 18
+    },
+    {
+      "member": "demo36_xj.bin",
+      "texture": 2,
+      "text": "도쿄 서부",
+      "size": 18
+    },
+    {
+      "member": "demo36_xj.bin",
+      "texture": 2,
+      "text": "도쿄 동부(맑음)",
+      "size": 18
+    },
+    {
+      "member": "demo36_xj.bin",
+      "texture": 2,
+      "text": "도쿄 동부(비)",
+      "size": 18
+    },
+    {
+      "member": "demo36_xj.bin",
+      "texture": 2,
+      "text": "오사카 고속도로",
+      "size": 18
+    },
+    {
+      "member": "demo36_xj.bin",
+      "texture": 2,
+      "text": "타미야",
+      "size": 18
+    },
+    {
+      "member": "demo36_xj.bin",
+      "texture": 2,
+      "text": "미국 더트 트랙",
+      "size": 18
+    },
+    {
+      "member": "demo36_xj.bin",
+      "texture": 2,
+      "text": "미국 스피드웨이",
+      "size": 18
+    },
+    {
+      "member": "demo03_xp.bin",
+      "texture": 2,
+      "text": "미국 더트 트랙",
+      "size": 18
+    },
+    {
+      "member": "demo03_xp.bin",
+      "texture": 2,
+      "text": "미국 스피드웨이",
+      "size": 18
+    },
+    {
+      "member": "demo03_xp.bin",
+      "texture": 2,
+      "text": "스즈카",
+      "size": 18
+    },
+    {
+      "member": "demo03_xp.bin",
+      "texture": 2,
+      "text": "롯코 힐",
+      "size": 18
+    },
+    {
+      "member": "demo03_xp.bin",
+      "texture": 2,
+      "text": "아카기 힐",
+      "size": 18
+    },
+    {
+      "member": "demo03_xp.bin",
+      "texture": 2,
+      "text": "도쿄 1구역",
+      "size": 18
+    },
+    {
+      "member": "demo03_xp.bin",
+      "texture": 2,
+      "text": "도쿄 2구역",
+      "size": 18
+    },
+    {
+      "member": "demo03_xp.bin",
+      "texture": 2,
+      "text": "오사카 고속도로",
+      "size": 18
+    },
+    {
+      "member": "demo03_xp.bin",
+      "texture": 2,
+      "text": "타미야",
+      "size": 18
+    },
+    {
+      "member": "demo03_xp.bin",
+      "texture": 2,
+      "text": "테스트 코스",
+      "size": 18
+    },
+    {
+      "member": "demo05_xp.bin",
+      "texture": 2,
+      "text": "미국 더트 트랙",
+      "size": 18
+    },
+    {
+      "member": "demo05_xp.bin",
+      "texture": 2,
+      "text": "미국 스피드웨이",
+      "size": 18
+    },
+    {
+      "member": "demo05_xp.bin",
+      "texture": 2,
+      "text": "스즈카",
+      "size": 18
+    },
+    {
+      "member": "demo05_xp.bin",
+      "texture": 2,
+      "text": "롯코 힐",
+      "size": 18
+    },
+    {
+      "member": "demo05_xp.bin",
+      "texture": 2,
+      "text": "아카기 힐",
+      "size": 18
+    },
+    {
+      "member": "demo05_xp.bin",
+      "texture": 2,
+      "text": "도쿄 서부",
+      "size": 18
+    },
+    {
+      "member": "demo05_xp.bin",
+      "texture": 2,
+      "text": "도쿄 동부(맑음)",
+      "size": 18
+    },
+    {
+      "member": "demo05_xp.bin",
+      "texture": 2,
+      "text": "도쿄 동부(비)",
+      "size": 18
+    },
+    {
+      "member": "demo05_xp.bin",
+      "texture": 2,
+      "text": "오사카 고속도로",
+      "size": 18
+    },
+    {
+      "member": "demo05_xp.bin",
+      "texture": 2,
+      "text": "타미야",
+      "size": 18
+    },
+    {
+      "member": "demo03e_xp.bin",
+      "texture": 2,
+      "text": "스즈카",
+      "size": 18
+    },
+    {
+      "member": "demo03e_xp.bin",
+      "texture": 2,
+      "text": "롯코 힐",
+      "size": 18
+    },
+    {
+      "member": "demo03e_xp.bin",
+      "texture": 2,
+      "text": "아카기 힐",
+      "size": 18
+    },
+    {
+      "member": "demo03e_xp.bin",
+      "texture": 2,
+      "text": "도쿄 1구역",
+      "size": 18
+    },
+    {
+      "member": "demo03e_xp.bin",
+      "texture": 2,
+      "text": "도쿄 2구역",
+      "size": 18
+    },
+    {
+      "member": "demo03e_xp.bin",
+      "texture": 2,
+      "text": "오사카 고속도로",
+      "size": 18
+    },
+    {
+      "member": "demo03e_xp.bin",
+      "texture": 2,
+      "text": "타미야",
+      "size": 18
+    },
+    {
+      "member": "demo03e_xp.bin",
+      "texture": 2,
+      "text": "테스트 코스",
+      "size": 18
+    },
+    {
+      "member": "demo25_xp.bin",
+      "texture": 0,
+      "text": "스즈카",
+      "size": 18
+    },
+    {
+      "member": "demo25_xp.bin",
+      "texture": 0,
+      "text": "롯코 힐",
+      "size": 18
+    },
+    {
+      "member": "demo25_xp.bin",
+      "texture": 0,
+      "text": "아카기 힐",
+      "size": 18
+    },
+    {
+      "member": "demo25_xp.bin",
+      "texture": 0,
+      "text": "도쿄 서부",
+      "size": 18
+    },
+    {
+      "member": "demo25_xp.bin",
+      "texture": 0,
+      "text": "도쿄 동부(맑음)",
+      "size": 18
+    },
+    {
+      "member": "demo25_xp.bin",
+      "texture": 0,
+      "text": "도쿄 동부(비)",
+      "size": 18
+    },
+    {
+      "member": "demo25_xp.bin",
+      "texture": 0,
+      "text": "오사카 고속도로",
+      "size": 18
+    },
+    {
+      "member": "demo25_xp.bin",
+      "texture": 1,
+      "text": "타미야",
+      "size": 18
+    },
+    {
+      "member": "demo25_xp.bin",
+      "texture": 1,
+      "text": "미국 더트 트랙",
+      "size": 18
+    },
+    {
+      "member": "demo25_xp.bin",
+      "texture": 1,
+      "text": "미국 스피드웨이",
+      "size": 18
+    },
+    {
+      "member": "demo30_xp.bin",
+      "texture": 7,
+      "text": "스즈카",
+      "size": 18
+    },
+    {
+      "member": "demo30_xp.bin",
+      "texture": 7,
+      "text": "롯코 힐",
+      "size": 18
+    },
+    {
+      "member": "demo30_xp.bin",
+      "texture": 7,
+      "text": "아카기 힐",
+      "size": 18
+    },
+    {
+      "member": "demo30_xp.bin",
+      "texture": 7,
+      "text": "도쿄 서부",
+      "size": 18
+    },
+    {
+      "member": "demo30_xp.bin",
+      "texture": 7,
+      "text": "도쿄 동부(맑음)",
+      "size": 18
+    },
+    {
+      "member": "demo30_xp.bin",
+      "texture": 7,
+      "text": "도쿄 동부(비)",
+      "size": 18
+    },
+    {
+      "member": "demo30_xp.bin",
+      "texture": 7,
+      "text": "오사카 고속도로",
+      "size": 18
+    },
+    {
+      "member": "demo30_xp.bin",
+      "texture": 7,
+      "text": "타미야",
+      "size": 18
+    },
+    {
+      "member": "demo30_xp.bin",
+      "texture": 7,
+      "text": "미국 더트 트랙",
+      "size": 18
+    },
+    {
+      "member": "demo30_xp.bin",
+      "texture": 7,
+      "text": "미국 스피드웨이",
+      "size": 18
+    },
+    {
+      "member": "demo05e_xp.bin",
+      "texture": 2,
+      "text": "스즈카",
+      "size": 18
+    },
+    {
+      "member": "demo05e_xp.bin",
+      "texture": 2,
+      "text": "롯코 힐",
+      "size": 18
+    },
+    {
+      "member": "demo05e_xp.bin",
+      "texture": 2,
+      "text": "아카기 힐",
+      "size": 18
+    },
+    {
+      "member": "demo05e_xp.bin",
+      "texture": 2,
+      "text": "도쿄 1구역",
+      "size": 18
+    },
+    {
+      "member": "demo05e_xp.bin",
+      "texture": 2,
+      "text": "도쿄 2구역",
+      "size": 18
+    },
+    {
+      "member": "demo05e_xp.bin",
+      "texture": 2,
+      "text": "오사카 고속도로",
+      "size": 18
+    },
+    {
+      "member": "demo05e_xp.bin",
+      "texture": 2,
+      "text": "타미야",
+      "size": 18
+    },
+    {
+      "member": "demo05e_xp.bin",
+      "texture": 2,
+      "text": "테스트 코스",
+      "size": 18
+    },
+    {
+      "member": "demo36_xp.bin",
+      "texture": 2,
+      "text": "스즈카",
+      "size": 18
+    },
+    {
+      "member": "demo36_xp.bin",
+      "texture": 2,
+      "text": "롯코 힐",
+      "size": 18
+    },
+    {
+      "member": "demo36_xp.bin",
+      "texture": 2,
+      "text": "아카기 힐",
+      "size": 18
+    },
+    {
+      "member": "demo36_xp.bin",
+      "texture": 2,
+      "text": "도쿄 서부",
+      "size": 18
+    },
+    {
+      "member": "demo36_xp.bin",
+      "texture": 2,
+      "text": "도쿄 동부(맑음)",
+      "size": 18
+    },
+    {
+      "member": "demo36_xp.bin",
+      "texture": 2,
+      "text": "도쿄 동부(비)",
+      "size": 18
+    },
+    {
+      "member": "demo36_xp.bin",
+      "texture": 2,
+      "text": "오사카 고속도로",
+      "size": 18
+    },
+    {
+      "member": "demo36_xp.bin",
+      "texture": 2,
+      "text": "타미야",
+      "size": 18
+    },
+    {
+      "member": "demo36_xp.bin",
+      "texture": 2,
+      "text": "미국 더트 트랙",
+      "size": 18
+    },
+    {
+      "member": "demo36_xp.bin",
+      "texture": 2,
+      "text": "미국 스피드웨이",
+      "size": 18
+    },
+    {
+      "member": "demo32_xu.bin",
+      "texture": 3,
+      "text": "스즈카",
+      "size": 18
+    },
+    {
+      "member": "demo32_xu.bin",
+      "texture": 3,
+      "text": "롯코 힐",
+      "size": 18
+    },
+    {
+      "member": "demo32_xu.bin",
+      "texture": 3,
+      "text": "아카기 힐",
+      "size": 18
+    },
+    {
+      "member": "demo32_xu.bin",
+      "texture": 3,
+      "text": "도쿄 서부",
+      "size": 18
+    },
+    {
+      "member": "demo32_xu.bin",
+      "texture": 3,
+      "text": "도쿄 동부(맑음)",
+      "size": 18
+    },
+    {
+      "member": "demo32_xu.bin",
+      "texture": 3,
+      "text": "도쿄 동부(비)",
+      "size": 18
+    },
+    {
+      "member": "demo32_xu.bin",
+      "texture": 3,
+      "text": "오사카 고속도로",
+      "size": 18
+    },
+    {
+      "member": "demo32_xu.bin",
+      "texture": 3,
+      "text": "타미야",
+      "size": 18
+    },
+    {
+      "member": "demo32_xj.bin",
+      "texture": 3,
+      "text": "스즈카",
+      "size": 18
+    },
+    {
+      "member": "demo32_xj.bin",
+      "texture": 3,
+      "text": "롯코 힐",
+      "size": 18
+    },
+    {
+      "member": "demo32_xj.bin",
+      "texture": 3,
+      "text": "아카기 힐",
+      "size": 18
+    },
+    {
+      "member": "demo32_xj.bin",
+      "texture": 3,
+      "text": "도쿄 서부",
+      "size": 18
+    },
+    {
+      "member": "demo32_xj.bin",
+      "texture": 3,
+      "text": "도쿄 동부(맑음)",
+      "size": 18
+    },
+    {
+      "member": "demo32_xj.bin",
+      "texture": 3,
+      "text": "도쿄 동부(비)",
+      "size": 18
+    },
+    {
+      "member": "demo32_xj.bin",
+      "texture": 3,
+      "text": "오사카 고속도로",
+      "size": 18
+    },
+    {
+      "member": "demo32_xj.bin",
+      "texture": 3,
+      "text": "타미야",
+      "size": 18
+    },
+    {
+      "member": "demo32_xp.bin",
+      "texture": 3,
+      "text": "스즈카",
+      "size": 18
+    },
+    {
+      "member": "demo32_xp.bin",
+      "texture": 3,
+      "text": "롯코 힐",
+      "size": 18
+    },
+    {
+      "member": "demo32_xp.bin",
+      "texture": 3,
+      "text": "아카기 힐",
+      "size": 18
+    },
+    {
+      "member": "demo32_xp.bin",
+      "texture": 3,
+      "text": "도쿄 서부",
+      "size": 18
+    },
+    {
+      "member": "demo32_xp.bin",
+      "texture": 3,
+      "text": "도쿄 동부(맑음)",
+      "size": 18
+    },
+    {
+      "member": "demo32_xp.bin",
+      "texture": 3,
+      "text": "도쿄 동부(비)",
+      "size": 18
+    },
+    {
+      "member": "demo32_xp.bin",
+      "texture": 3,
+      "text": "오사카 고속도로",
+      "size": 18
+    },
+    {
+      "member": "demo32_xp.bin",
+      "texture": 3,
+      "text": "타미야",
+      "size": 18
+    },
+    {
+      "member": "demo07_xu.bin",
+      "texture": 3,
+      "text": "스즈카",
+      "size": 18
+    },
+    {
+      "member": "demo07_xu.bin",
+      "texture": 3,
+      "text": "롯코 힐",
+      "size": 18
+    },
+    {
+      "member": "demo07_xu.bin",
+      "texture": 3,
+      "text": "아카기 힐",
+      "size": 18
+    },
+    {
+      "member": "demo07_xu.bin",
+      "texture": 3,
+      "text": "도쿄 서부",
+      "size": 18
+    },
+    {
+      "member": "demo07_xu.bin",
+      "texture": 3,
+      "text": "도쿄 동부(맑음)",
+      "size": 18
+    },
+    {
+      "member": "demo07_xu.bin",
+      "texture": 3,
+      "text": "도쿄 동부(비)",
+      "size": 18
+    },
+    {
+      "member": "demo07_xu.bin",
+      "texture": 3,
+      "text": "오사카 고속도로",
+      "size": 18
+    },
+    {
+      "member": "demo07_xu.bin",
+      "texture": 3,
+      "text": "타미야",
+      "size": 18
+    },
+    {
+      "member": "demo65_xu.bin",
+      "texture": 2,
+      "text": "도쿄 동부(맑음)",
+      "size": 18
+    },
+    {
+      "member": "demo65_xu.bin",
+      "texture": 2,
+      "text": "미국 더트 트랙",
+      "size": 18
+    },
+    {
+      "member": "demo65_xu.bin",
+      "texture": 5,
+      "text": "스즈카",
+      "size": 18
+    },
+    {
+      "member": "demo65_xu.bin",
+      "texture": 5,
+      "text": "롯코 힐",
+      "size": 18
+    },
+    {
+      "member": "demo65_xu.bin",
+      "texture": 5,
+      "text": "아카기 힐",
+      "size": 18
+    },
+    {
+      "member": "demo65_xu.bin",
+      "texture": 5,
+      "text": "도쿄 서부",
+      "size": 18
+    },
+    {
+      "member": "demo65_xu.bin",
+      "texture": 5,
+      "text": "도쿄 동부(비)",
+      "size": 18
+    },
+    {
+      "member": "demo65_xu.bin",
+      "texture": 5,
+      "text": "오사카 고속도로",
+      "size": 18
+    },
+    {
+      "member": "demo65_xu.bin",
+      "texture": 5,
+      "text": "타미야",
+      "size": 18
+    },
+    {
+      "member": "demo65_xu.bin",
+      "texture": 5,
+      "text": "미국 스피드웨이",
+      "size": 18
+    },
+    {
+      "member": "demo07_xj.bin",
+      "texture": 3,
+      "text": "스즈카",
+      "size": 18
+    },
+    {
+      "member": "demo07_xj.bin",
+      "texture": 3,
+      "text": "롯코 힐",
+      "size": 18
+    },
+    {
+      "member": "demo07_xj.bin",
+      "texture": 3,
+      "text": "아카기 힐",
+      "size": 18
+    },
+    {
+      "member": "demo07_xj.bin",
+      "texture": 3,
+      "text": "도쿄 서부",
+      "size": 18
+    },
+    {
+      "member": "demo07_xj.bin",
+      "texture": 3,
+      "text": "도쿄 동부(맑음)",
+      "size": 18
+    },
+    {
+      "member": "demo07_xj.bin",
+      "texture": 3,
+      "text": "도쿄 동부(비)",
+      "size": 18
+    },
+    {
+      "member": "demo07_xj.bin",
+      "texture": 3,
+      "text": "오사카 고속도로",
+      "size": 18
+    },
+    {
+      "member": "demo07_xj.bin",
+      "texture": 3,
+      "text": "타미야",
+      "size": 18
+    },
+    {
+      "member": "demo65_xj.bin",
+      "texture": 2,
+      "text": "도쿄 동부(맑음)",
+      "size": 18
+    },
+    {
+      "member": "demo65_xj.bin",
+      "texture": 2,
+      "text": "미국 더트 트랙",
+      "size": 18
+    },
+    {
+      "member": "demo65_xj.bin",
+      "texture": 5,
+      "text": "스즈카",
+      "size": 18
+    },
+    {
+      "member": "demo65_xj.bin",
+      "texture": 5,
+      "text": "롯코 힐",
+      "size": 18
+    },
+    {
+      "member": "demo65_xj.bin",
+      "texture": 5,
+      "text": "아카기 힐",
+      "size": 18
+    },
+    {
+      "member": "demo65_xj.bin",
+      "texture": 5,
+      "text": "도쿄 서부",
+      "size": 18
+    },
+    {
+      "member": "demo65_xj.bin",
+      "texture": 5,
+      "text": "도쿄 동부(비)",
+      "size": 18
+    },
+    {
+      "member": "demo65_xj.bin",
+      "texture": 5,
+      "text": "오사카 고속도로",
+      "size": 18
+    },
+    {
+      "member": "demo65_xj.bin",
+      "texture": 5,
+      "text": "타미야",
+      "size": 18
+    },
+    {
+      "member": "demo65_xj.bin",
+      "texture": 5,
+      "text": "미국 스피드웨이",
+      "size": 18
+    },
+    {
+      "member": "demo07_xp.bin",
+      "texture": 3,
+      "text": "스즈카",
+      "size": 18
+    },
+    {
+      "member": "demo07_xp.bin",
+      "texture": 3,
+      "text": "롯코 힐",
+      "size": 18
+    },
+    {
+      "member": "demo07_xp.bin",
+      "texture": 3,
+      "text": "아카기 힐",
+      "size": 18
+    },
+    {
+      "member": "demo07_xp.bin",
+      "texture": 3,
+      "text": "도쿄 서부",
+      "size": 18
+    },
+    {
+      "member": "demo07_xp.bin",
+      "texture": 3,
+      "text": "도쿄 동부(맑음)",
+      "size": 18
+    },
+    {
+      "member": "demo07_xp.bin",
+      "texture": 3,
+      "text": "도쿄 동부(비)",
+      "size": 18
+    },
+    {
+      "member": "demo07_xp.bin",
+      "texture": 3,
+      "text": "오사카 고속도로",
+      "size": 18
+    },
+    {
+      "member": "demo07_xp.bin",
+      "texture": 3,
+      "text": "타미야",
+      "size": 18
+    },
+    {
+      "member": "demo65_xp.bin",
+      "texture": 2,
+      "text": "도쿄 동부(맑음)",
+      "size": 18
+    },
+    {
+      "member": "demo65_xp.bin",
+      "texture": 2,
+      "text": "미국 더트 트랙",
+      "size": 18
+    },
+    {
+      "member": "demo65_xp.bin",
+      "texture": 5,
+      "text": "스즈카",
+      "size": 18
+    },
+    {
+      "member": "demo65_xp.bin",
+      "texture": 5,
+      "text": "롯코 힐",
+      "size": 18
+    },
+    {
+      "member": "demo65_xp.bin",
+      "texture": 5,
+      "text": "아카기 힐",
+      "size": 18
+    },
+    {
+      "member": "demo65_xp.bin",
+      "texture": 5,
+      "text": "도쿄 서부",
+      "size": 18
+    },
+    {
+      "member": "demo65_xp.bin",
+      "texture": 5,
+      "text": "도쿄 동부(비)",
+      "size": 18
+    },
+    {
+      "member": "demo65_xp.bin",
+      "texture": 5,
+      "text": "오사카 고속도로",
+      "size": 18
+    },
+    {
+      "member": "demo65_xp.bin",
+      "texture": 5,
+      "text": "타미야",
+      "size": 18
+    },
+    {
+      "member": "demo65_xp.bin",
+      "texture": 5,
+      "text": "미국 스피드웨이",
+      "size": 18
+    },
+    {
+      "member": "demo07e_xu.bin",
+      "texture": 4,
+      "text": "스즈카",
+      "size": 18
+    },
+    {
+      "member": "demo07e_xu.bin",
+      "texture": 4,
+      "text": "롯코 힐",
+      "size": 18
+    },
+    {
+      "member": "demo07e_xu.bin",
+      "texture": 4,
+      "text": "아카기 힐",
+      "size": 18
+    },
+    {
+      "member": "demo07e_xu.bin",
+      "texture": 4,
+      "text": "도쿄 1구역",
+      "size": 18
+    },
+    {
+      "member": "demo07e_xu.bin",
+      "texture": 4,
+      "text": "도쿄 2구역",
+      "size": 18
+    },
+    {
+      "member": "demo07e_xu.bin",
+      "texture": 4,
+      "text": "오사카 고속도로",
+      "size": 18
+    },
+    {
+      "member": "demo07e_xu.bin",
+      "texture": 4,
+      "text": "타미야",
+      "size": 18
+    },
+    {
+      "member": "demo07e_xu.bin",
+      "texture": 4,
+      "text": "테스트 코스",
+      "size": 18
+    },
+    {
+      "member": "demo07e_xj.bin",
+      "texture": 4,
+      "text": "스즈카",
+      "size": 18
+    },
+    {
+      "member": "demo07e_xj.bin",
+      "texture": 4,
+      "text": "롯코 힐",
+      "size": 18
+    },
+    {
+      "member": "demo07e_xj.bin",
+      "texture": 4,
+      "text": "아카기 힐",
+      "size": 18
+    },
+    {
+      "member": "demo07e_xj.bin",
+      "texture": 4,
+      "text": "도쿄 1구역",
+      "size": 18
+    },
+    {
+      "member": "demo07e_xj.bin",
+      "texture": 4,
+      "text": "도쿄 2구역",
+      "size": 18
+    },
+    {
+      "member": "demo07e_xj.bin",
+      "texture": 4,
+      "text": "오사카 고속도로",
+      "size": 18
+    },
+    {
+      "member": "demo07e_xj.bin",
+      "texture": 4,
+      "text": "타미야",
+      "size": 18
+    },
+    {
+      "member": "demo07e_xj.bin",
+      "texture": 4,
+      "text": "테스트 코스",
+      "size": 18
+    },
+    {
+      "member": "demo07e_xp.bin",
+      "texture": 4,
+      "text": "스즈카",
+      "size": 18
+    },
+    {
+      "member": "demo07e_xp.bin",
+      "texture": 4,
+      "text": "롯코 힐",
+      "size": 18
+    },
+    {
+      "member": "demo07e_xp.bin",
+      "texture": 4,
+      "text": "아카기 힐",
+      "size": 18
+    },
+    {
+      "member": "demo07e_xp.bin",
+      "texture": 4,
+      "text": "도쿄 1구역",
+      "size": 18
+    },
+    {
+      "member": "demo07e_xp.bin",
+      "texture": 4,
+      "text": "도쿄 2구역",
+      "size": 18
+    },
+    {
+      "member": "demo07e_xp.bin",
+      "texture": 4,
+      "text": "오사카 고속도로",
+      "size": 18
+    },
+    {
+      "member": "demo07e_xp.bin",
+      "texture": 4,
+      "text": "타미야",
+      "size": 18
+    },
+    {
+      "member": "demo07e_xp.bin",
+      "texture": 4,
+      "text": "테스트 코스",
+      "size": 18
+    },
+    {
+      "member": "demo46_xu.bin",
+      "texture": 0,
+      "text": "스즈카",
+      "size": 13
+    },
+    {
+      "member": "demo46_xu.bin",
+      "texture": 0,
+      "text": "롯코 힐",
+      "size": 13
+    },
+    {
+      "member": "demo46_xu.bin",
+      "texture": 0,
+      "text": "아카기 힐",
+      "size": 13
+    },
+    {
+      "member": "demo46_xu.bin",
+      "texture": 0,
+      "text": "도쿄 서부",
+      "size": 13
+    },
+    {
+      "member": "demo46_xu.bin",
+      "texture": 0,
+      "text": "도쿄 동부(맑음)",
+      "size": 13
+    },
+    {
+      "member": "demo46_xu.bin",
+      "texture": 0,
+      "text": "도쿄 동부(비)",
+      "size": 13
+    },
+    {
+      "member": "demo46_xu.bin",
+      "texture": 0,
+      "text": "오사카 고속도로",
+      "size": 13
+    },
+    {
+      "member": "demo46_xu.bin",
+      "texture": 0,
+      "text": "타미야",
+      "size": 13
+    },
+    {
+      "member": "demo46_xu.bin",
+      "texture": 0,
+      "text": "미국 스피드웨이",
+      "size": 13
+    },
+    {
+      "member": "demo46_xu.bin",
+      "texture": 0,
+      "text": "미국 더트 트랙",
+      "size": 13
+    },
+    {
+      "member": "demo46_xj.bin",
+      "texture": 0,
+      "text": "스즈카",
+      "size": 13
+    },
+    {
+      "member": "demo46_xj.bin",
+      "texture": 0,
+      "text": "롯코 힐",
+      "size": 13
+    },
+    {
+      "member": "demo46_xj.bin",
+      "texture": 0,
+      "text": "아카기 힐",
+      "size": 13
+    },
+    {
+      "member": "demo46_xj.bin",
+      "texture": 0,
+      "text": "도쿄 서부",
+      "size": 13
+    },
+    {
+      "member": "demo46_xj.bin",
+      "texture": 0,
+      "text": "도쿄 동부(맑음)",
+      "size": 13
+    },
+    {
+      "member": "demo46_xj.bin",
+      "texture": 0,
+      "text": "도쿄 동부(비)",
+      "size": 13
+    },
+    {
+      "member": "demo46_xj.bin",
+      "texture": 0,
+      "text": "오사카 고속도로",
+      "size": 13
+    },
+    {
+      "member": "demo46_xj.bin",
+      "texture": 0,
+      "text": "타미야",
+      "size": 13
+    },
+    {
+      "member": "demo46_xj.bin",
+      "texture": 0,
+      "text": "미국 스피드웨이",
+      "size": 13
+    },
+    {
+      "member": "demo46_xj.bin",
+      "texture": 0,
+      "text": "미국 더트 트랙",
+      "size": 13
+    },
+    {
+      "member": "demo46_xp.bin",
+      "texture": 0,
+      "text": "스즈카",
+      "size": 13
+    },
+    {
+      "member": "demo46_xp.bin",
+      "texture": 0,
+      "text": "롯코 힐",
+      "size": 13
+    },
+    {
+      "member": "demo46_xp.bin",
+      "texture": 0,
+      "text": "아카기 힐",
+      "size": 13
+    },
+    {
+      "member": "demo46_xp.bin",
+      "texture": 0,
+      "text": "도쿄 서부",
+      "size": 13
+    },
+    {
+      "member": "demo46_xp.bin",
+      "texture": 0,
+      "text": "도쿄 동부(맑음)",
+      "size": 13
+    },
+    {
+      "member": "demo46_xp.bin",
+      "texture": 0,
+      "text": "도쿄 동부(비)",
+      "size": 13
+    },
+    {
+      "member": "demo46_xp.bin",
+      "texture": 0,
+      "text": "오사카 고속도로",
+      "size": 13
+    },
+    {
+      "member": "demo46_xp.bin",
+      "texture": 0,
+      "text": "타미야",
+      "size": 13
+    },
+    {
+      "member": "demo46_xp.bin",
+      "texture": 0,
+      "text": "미국 스피드웨이",
+      "size": 13
+    },
+    {
+      "member": "demo46_xp.bin",
+      "texture": 0,
+      "text": "미국 더트 트랙",
+      "size": 13
+    }
+  ],
+  "original_course_ids_and_semantic_order_retained": true,
+  "transmission_native_uv_checks": [
+    {
+      "member": "demo30_xu.bin",
+      "text": "AT",
+      "complete_soft_ink_inside_native_sample": true,
+      "native_sample": [
+        193,
+        65,
+        255,
+        95
+      ]
+    },
+    {
+      "member": "demo30_xu.bin",
+      "text": "MT",
+      "complete_soft_ink_inside_native_sample": true,
+      "native_sample": [
+        193,
+        97,
+        255,
+        127
+      ]
+    },
+    {
+      "member": "demo36_xu.bin",
+      "text": "AT",
+      "complete_soft_ink_inside_native_sample": true,
+      "native_sample": [
+        193,
+        65,
+        255,
+        95
+      ]
+    },
+    {
+      "member": "demo36_xu.bin",
+      "text": "MT",
+      "complete_soft_ink_inside_native_sample": true,
+      "native_sample": [
+        193,
+        97,
+        255,
+        127
+      ]
+    },
+    {
+      "member": "demo30_xj.bin",
+      "text": "AT",
+      "complete_soft_ink_inside_native_sample": true,
+      "native_sample": [
+        193,
+        65,
+        255,
+        95
+      ]
+    },
+    {
+      "member": "demo30_xj.bin",
+      "text": "MT",
+      "complete_soft_ink_inside_native_sample": true,
+      "native_sample": [
+        193,
+        97,
+        255,
+        127
+      ]
+    },
+    {
+      "member": "demo36_xj.bin",
+      "text": "AT",
+      "complete_soft_ink_inside_native_sample": true,
+      "native_sample": [
+        193,
+        65,
+        255,
+        95
+      ]
+    },
+    {
+      "member": "demo36_xj.bin",
+      "text": "MT",
+      "complete_soft_ink_inside_native_sample": true,
+      "native_sample": [
+        193,
+        97,
+        255,
+        127
+      ]
+    },
+    {
+      "member": "demo30_xp.bin",
+      "text": "AT",
+      "complete_soft_ink_inside_native_sample": true,
+      "native_sample": [
+        193,
+        65,
+        255,
+        95
+      ]
+    },
+    {
+      "member": "demo30_xp.bin",
+      "text": "MT",
+      "complete_soft_ink_inside_native_sample": true,
+      "native_sample": [
+        193,
+        97,
+        255,
+        127
+      ]
+    },
+    {
+      "member": "demo36_xp.bin",
+      "text": "AT",
+      "complete_soft_ink_inside_native_sample": true,
+      "native_sample": [
+        193,
+        65,
+        255,
+        95
+      ]
+    },
+    {
+      "member": "demo36_xp.bin",
+      "text": "MT",
+      "complete_soft_ink_inside_native_sample": true,
+      "native_sample": [
+        193,
+        97,
+        255,
+        127
+      ]
+    }
+  ],
+  "original_large_art_checks": [
+    {
+      "member": "demo01e_xu.bin",
+      "all_original_black_best_lap_art_pixels_identical": true,
+      "pixels": 0
+    },
+    {
+      "member": "demo07_xu.bin",
+      "all_original_black_best_lap_art_pixels_identical": true,
+      "pixels": 11645
+    },
+    {
+      "member": "demo07e_xu.bin",
+      "all_original_black_best_lap_art_pixels_identical": true,
+      "pixels": 1428
+    },
+    {
+      "member": "demo32_xu.bin",
+      "all_original_black_best_lap_art_pixels_identical": true,
+      "pixels": 11645
+    },
+    {
+      "member": "demo65_xu.bin",
+      "all_original_black_best_lap_art_pixels_identical": true,
+      "pixels": 0
+    },
+    {
+      "member": "demo01e_xj.bin",
+      "all_original_black_best_lap_art_pixels_identical": true,
+      "pixels": 0
+    },
+    {
+      "member": "demo07_xj.bin",
+      "all_original_black_best_lap_art_pixels_identical": true,
+      "pixels": 11645
+    },
+    {
+      "member": "demo07e_xj.bin",
+      "all_original_black_best_lap_art_pixels_identical": true,
+      "pixels": 1428
+    },
+    {
+      "member": "demo32_xj.bin",
+      "all_original_black_best_lap_art_pixels_identical": true,
+      "pixels": 11645
+    },
+    {
+      "member": "demo65_xj.bin",
+      "all_original_black_best_lap_art_pixels_identical": true,
+      "pixels": 0
+    },
+    {
+      "member": "demo01e_xp.bin",
+      "all_original_black_best_lap_art_pixels_identical": true,
+      "pixels": 0
+    },
+    {
+      "member": "demo07_xp.bin",
+      "all_original_black_best_lap_art_pixels_identical": true,
+      "pixels": 11645
+    },
+    {
+      "member": "demo07e_xp.bin",
+      "all_original_black_best_lap_art_pixels_identical": true,
+      "pixels": 1428
+    },
+    {
+      "member": "demo32_xp.bin",
+      "all_original_black_best_lap_art_pixels_identical": true,
+      "pixels": 11645
+    },
+    {
+      "member": "demo65_xp.bin",
+      "all_original_black_best_lap_art_pixels_identical": true,
+      "pixels": 0
+    }
+  ],
+  "actual_popup_caption_checks": [
+    {
+      "member": "demo45_xu.bin",
+      "text": "확인",
+      "actual_caption_meshes": [
+        4,
+        11
+      ],
+      "all_soft_ink_inside_uv": true
+    },
+    {
+      "member": "demo45_xu.bin",
+      "text": "아니오",
+      "actual_caption_meshes": [
+        10,
+        17
+      ],
+      "all_soft_ink_inside_uv": true
+    },
+    {
+      "member": "demo60_xu.bin",
+      "text": "확인",
+      "actual_caption_meshes": [
+        70,
+        77
+      ],
+      "all_soft_ink_inside_uv": true
+    },
+    {
+      "member": "demo60_xu.bin",
+      "text": "아니오",
+      "actual_caption_meshes": [
+        76,
+        83
+      ],
+      "all_soft_ink_inside_uv": true
+    },
+    {
+      "member": "demo45_xj.bin",
+      "text": "확인",
+      "actual_caption_meshes": [
+        4,
+        11
+      ],
+      "all_soft_ink_inside_uv": true
+    },
+    {
+      "member": "demo45_xj.bin",
+      "text": "아니오",
+      "actual_caption_meshes": [
+        10,
+        17
+      ],
+      "all_soft_ink_inside_uv": true
+    },
+    {
+      "member": "demo60_xj.bin",
+      "text": "확인",
+      "actual_caption_meshes": [
+        70,
+        77
+      ],
+      "all_soft_ink_inside_uv": true
+    },
+    {
+      "member": "demo60_xj.bin",
+      "text": "아니오",
+      "actual_caption_meshes": [
+        76,
+        83
+      ],
+      "all_soft_ink_inside_uv": true
+    },
+    {
+      "member": "demo45_xp.bin",
+      "text": "확인",
+      "actual_caption_meshes": [
+        4,
+        11
+      ],
+      "all_soft_ink_inside_uv": true
+    },
+    {
+      "member": "demo45_xp.bin",
+      "text": "아니오",
+      "actual_caption_meshes": [
+        10,
+        17
+      ],
+      "all_soft_ink_inside_uv": true
+    },
+    {
+      "member": "demo60_xp.bin",
+      "text": "확인",
+      "actual_caption_meshes": [
+        70,
+        77
+      ],
+      "all_soft_ink_inside_uv": true
+    },
+    {
+      "member": "demo60_xp.bin",
+      "text": "아니오",
+      "actual_caption_meshes": [
+        76,
+        83
+      ],
+      "all_soft_ink_inside_uv": true
+    }
+  ],
+  "overwrite_scan": {
+    "checked": 1226,
+    "skipped": {
+      "special renderer": 36,
+      "opaque background": 17,
+      "small core": 2
+    },
+    "candidates": [],
+    "candidate_count": 0,
+    "final_atlas_compared_to_independent_font_raster": true,
+    "requires_manual_candidate_review": true
+  },
+  "critical_art": {
+    "passed": true,
+    "all_three_copies": true,
+    "art_checks": [
+      {
+        "member": "demo66_xu.bin",
+        "both_original_badge_borders_identical": true
+      },
+      {
+        "member": "demo3F_xu.bin",
+        "original_shop_brand_below_engine_caption_identical": true
+      },
+      {
+        "member": "demo1A_xu.bin",
+        "sticker_yes_no_size": 18,
+        "original_art_untouched_by_unused_caption_cell": true,
+        "complete_native_uv": true,
+        "right_anchor_identical": true
+      },
+      {
+        "member": "demo1A_xu.bin",
+        "texture": 0,
+        "region": [
+          96,
+          112,
+          64,
+          32
+        ],
+        "original_visible_art_palette_indices_identical": true
+      },
+      {
+        "member": "demo1A_xu.bin",
+        "texture": 0,
+        "region": [
+          128,
+          160,
+          128,
+          32
+        ],
+        "original_visible_art_palette_indices_identical": true
+      },
+      {
+        "member": "demo1A_xu.bin",
+        "texture": 0,
+        "region": [
+          48,
+          192,
+          48,
+          64
+        ],
+        "original_visible_art_palette_indices_identical": true
+      },
+      {
+        "member": "demo1A_xu.bin",
+        "texture": 0,
+        "region": [
+          0,
+          208,
+          48,
+          32
+        ],
+        "original_visible_art_palette_indices_identical": true
+      },
+      {
+        "member": "demo65_xu.bin",
+        "texture": 3,
+        "region": [
+          160,
+          234,
+          32,
+          22
+        ],
+        "original_visible_art_palette_indices_identical": true
+      },
+      {
+        "member": "demo65_xu.bin",
+        "texture": 3,
+        "region": [
+          0,
+          236,
+          128,
+          20
+        ],
+        "original_visible_art_palette_indices_identical": true
+      },
+      {
+        "member": "demo26_xu.bin",
+        "texture": 7,
+        "clean_original_tyres_reused": true,
+        "background_complete": true,
+        "packed_matches_layers": true
+      },
+      {
+        "member": "demo01_xu.bin",
+        "texture": 1,
+        "original_frame_and_a_logo_identical": true,
+        "wordmark_only_region": [
+          138,
+          232,
+          110,
+          16
+        ]
+      },
+      {
+        "member": "demo01e_xu.bin",
+        "texture": 1,
+        "original_frame_and_a_logo_identical": true,
+        "wordmark_only_region": [
+          138,
+          232,
+          110,
+          16
+        ]
+      },
+      {
+        "member": "demo66_xj.bin",
+        "both_original_badge_borders_identical": true
+      },
+      {
+        "member": "demo3F_xj.bin",
+        "original_shop_brand_below_engine_caption_identical": true
+      },
+      {
+        "member": "demo1A_xj.bin",
+        "sticker_yes_no_size": 18,
+        "original_art_untouched_by_unused_caption_cell": true,
+        "complete_native_uv": true,
+        "right_anchor_identical": true
+      },
+      {
+        "member": "demo1A_xj.bin",
+        "texture": 0,
+        "region": [
+          96,
+          112,
+          64,
+          32
+        ],
+        "original_visible_art_palette_indices_identical": true
+      },
+      {
+        "member": "demo1A_xj.bin",
+        "texture": 0,
+        "region": [
+          128,
+          160,
+          128,
+          32
+        ],
+        "original_visible_art_palette_indices_identical": true
+      },
+      {
+        "member": "demo1A_xj.bin",
+        "texture": 0,
+        "region": [
+          48,
+          192,
+          48,
+          64
+        ],
+        "original_visible_art_palette_indices_identical": true
+      },
+      {
+        "member": "demo1A_xj.bin",
+        "texture": 0,
+        "region": [
+          0,
+          208,
+          48,
+          32
+        ],
+        "original_visible_art_palette_indices_identical": true
+      },
+      {
+        "member": "demo65_xj.bin",
+        "texture": 3,
+        "region": [
+          160,
+          234,
+          32,
+          22
+        ],
+        "original_visible_art_palette_indices_identical": true
+      },
+      {
+        "member": "demo65_xj.bin",
+        "texture": 3,
+        "region": [
+          0,
+          236,
+          128,
+          20
+        ],
+        "original_visible_art_palette_indices_identical": true
+      },
+      {
+        "member": "demo26_xj.bin",
+        "texture": 7,
+        "clean_original_tyres_reused": true,
+        "background_complete": true,
+        "packed_matches_layers": true
+      },
+      {
+        "member": "demo01_xj.bin",
+        "texture": 1,
+        "original_frame_and_a_logo_identical": true,
+        "wordmark_only_region": [
+          138,
+          232,
+          110,
+          16
+        ]
+      },
+      {
+        "member": "demo01e_xj.bin",
+        "texture": 1,
+        "original_frame_and_a_logo_identical": true,
+        "wordmark_only_region": [
+          138,
+          232,
+          110,
+          16
+        ]
+      },
+      {
+        "member": "demo66_xp.bin",
+        "both_original_badge_borders_identical": true
+      },
+      {
+        "member": "demo3F_xp.bin",
+        "original_shop_brand_below_engine_caption_identical": true
+      },
+      {
+        "member": "demo1A_xp.bin",
+        "sticker_yes_no_size": 18,
+        "original_art_untouched_by_unused_caption_cell": true,
+        "complete_native_uv": true,
+        "right_anchor_identical": true
+      },
+      {
+        "member": "demo1A_xp.bin",
+        "texture": 0,
+        "region": [
+          96,
+          112,
+          64,
+          32
+        ],
+        "original_visible_art_palette_indices_identical": true
+      },
+      {
+        "member": "demo1A_xp.bin",
+        "texture": 0,
+        "region": [
+          128,
+          160,
+          128,
+          32
+        ],
+        "original_visible_art_palette_indices_identical": true
+      },
+      {
+        "member": "demo1A_xp.bin",
+        "texture": 0,
+        "region": [
+          48,
+          192,
+          48,
+          64
+        ],
+        "original_visible_art_palette_indices_identical": true
+      },
+      {
+        "member": "demo1A_xp.bin",
+        "texture": 0,
+        "region": [
+          0,
+          208,
+          48,
+          32
+        ],
+        "original_visible_art_palette_indices_identical": true
+      },
+      {
+        "member": "demo65_xp.bin",
+        "texture": 3,
+        "region": [
+          160,
+          234,
+          32,
+          22
+        ],
+        "original_visible_art_palette_indices_identical": true
+      },
+      {
+        "member": "demo65_xp.bin",
+        "texture": 3,
+        "region": [
+          0,
+          236,
+          128,
+          20
+        ],
+        "original_visible_art_palette_indices_identical": true
+      },
+      {
+        "member": "demo26_xp.bin",
+        "texture": 7,
+        "clean_original_tyres_reused": true,
+        "background_complete": true,
+        "packed_matches_layers": true
+      },
+      {
+        "member": "demo01_xp.bin",
+        "texture": 1,
+        "original_frame_and_a_logo_identical": true,
+        "wordmark_only_region": [
+          138,
+          232,
+          110,
+          16
+        ]
+      },
+      {
+        "member": "demo01e_xp.bin",
+        "texture": 1,
+        "original_frame_and_a_logo_identical": true,
+        "wordmark_only_region": [
+          138,
+          232,
+          110,
+          16
+        ]
+      }
+    ],
+    "reference_font_height_checks": [
+      {
+        "member": "demo1A_xu.bin",
+        "source": "sample",
+        "text": "샘플",
+        "source_ink_height": 14,
+        "korean_ink_height": 14.75,
+        "font": "Noto Sans KR Bold",
+        "size": 16,
+        "height_difference": 0.75
+      },
+      {
+        "member": "demo1A_xu.bin",
+        "source": "load",
+        "text": "로드",
+        "source_ink_height": 14,
+        "korean_ink_height": 12.5,
+        "font": "Noto Sans KR Bold",
+        "size": 16,
+        "height_difference": -1.5
+      },
+      {
+        "member": "demo1A_xu.bin",
+        "source": "save",
+        "text": "저장",
+        "source_ink_height": 14,
+        "korean_ink_height": 15.0,
+        "font": "Noto Sans KR Bold",
+        "size": 16,
+        "height_difference": 1.0
+      },
+      {
+        "member": "demo1A_xu.bin",
+        "source": "exit",
+        "text": "나가기",
+        "source_ink_height": 14,
+        "korean_ink_height": 15.0,
+        "font": "Noto Sans KR Bold",
+        "size": 16,
+        "height_difference": 1.0
+      },
+      {
+        "member": "demo1A_xu.bin",
+        "source": "toolbox",
+        "text": "도구함",
+        "source_ink_height": 13,
+        "korean_ink_height": 12.25,
+        "font": "Noto Sans KR Bold",
+        "size": 13,
+        "height_difference": -0.75
+      },
+      {
+        "member": "demo1A_xu.bin",
+        "source": "size",
+        "text": "크기",
+        "source_ink_height": 9,
+        "korean_ink_height": 12.25,
+        "font": "Noto Sans KR Bold",
+        "size": 13,
+        "height_difference": 3.25
+      },
+      {
+        "member": "demo1A_xu.bin",
+        "source": "zoomup",
+        "text": "확대",
+        "source_ink_height": 12,
+        "korean_ink_height": 12.25,
+        "font": "Noto Sans KR Bold",
+        "size": 13,
+        "height_difference": 0.25
+      },
+      {
+        "member": "demo1A_xu.bin",
+        "source": "zoom out",
+        "text": "축소",
+        "source_ink_height": 12,
+        "korean_ink_height": 12.25,
+        "font": "Noto Sans KR Bold",
+        "size": 13,
+        "height_difference": 0.25
+      },
+      {
+        "member": "demo15_xu.bin",
+        "source": "random:",
+        "text": "무작위:",
+        "source_ink_height": 21,
+        "korean_ink_height": 18.75,
+        "font": "Noto Sans KR Bold",
+        "size": 20,
+        "height_difference": -2.25
+      },
+      {
+        "member": "demo15_xu.bin",
+        "source": "clear:",
+        "text": "지우기:",
+        "source_ink_height": 20,
+        "korean_ink_height": 18.75,
+        "font": "Noto Sans KR Bold",
+        "size": 20,
+        "height_difference": -1.25
+      },
+      {
+        "member": "demo3F_xu.bin",
+        "source": "change engine",
+        "text": "엔진 교체",
+        "source_ink_height": 30,
+        "korean_ink_height": 29.75,
+        "font": "Noto Sans KR Bold",
+        "size": 32,
+        "height_difference": -0.25
+      },
+      {
+        "member": "demo65_xu.bin",
+        "source": "register",
+        "text": "등록",
+        "source_ink_height": 18,
+        "korean_ink_height": 14.75,
+        "font": "Noto Sans KR Bold",
+        "size": 16,
+        "height_difference": -3.25
+      },
+      {
+        "member": "demo1A_xj.bin",
+        "source": "sample",
+        "text": "샘플",
+        "source_ink_height": 14,
+        "korean_ink_height": 14.75,
+        "font": "Noto Sans KR Bold",
+        "size": 16,
+        "height_difference": 0.75
+      },
+      {
+        "member": "demo1A_xj.bin",
+        "source": "load",
+        "text": "로드",
+        "source_ink_height": 14,
+        "korean_ink_height": 12.5,
+        "font": "Noto Sans KR Bold",
+        "size": 16,
+        "height_difference": -1.5
+      },
+      {
+        "member": "demo1A_xj.bin",
+        "source": "save",
+        "text": "저장",
+        "source_ink_height": 14,
+        "korean_ink_height": 15.0,
+        "font": "Noto Sans KR Bold",
+        "size": 16,
+        "height_difference": 1.0
+      },
+      {
+        "member": "demo1A_xj.bin",
+        "source": "exit",
+        "text": "나가기",
+        "source_ink_height": 14,
+        "korean_ink_height": 15.0,
+        "font": "Noto Sans KR Bold",
+        "size": 16,
+        "height_difference": 1.0
+      },
+      {
+        "member": "demo1A_xj.bin",
+        "source": "toolbox",
+        "text": "도구함",
+        "source_ink_height": 13,
+        "korean_ink_height": 12.25,
+        "font": "Noto Sans KR Bold",
+        "size": 13,
+        "height_difference": -0.75
+      },
+      {
+        "member": "demo1A_xj.bin",
+        "source": "size",
+        "text": "크기",
+        "source_ink_height": 9,
+        "korean_ink_height": 12.25,
+        "font": "Noto Sans KR Bold",
+        "size": 13,
+        "height_difference": 3.25
+      },
+      {
+        "member": "demo1A_xj.bin",
+        "source": "zoomup",
+        "text": "확대",
+        "source_ink_height": 12,
+        "korean_ink_height": 12.25,
+        "font": "Noto Sans KR Bold",
+        "size": 13,
+        "height_difference": 0.25
+      },
+      {
+        "member": "demo1A_xj.bin",
+        "source": "zoom out",
+        "text": "축소",
+        "source_ink_height": 12,
+        "korean_ink_height": 12.25,
+        "font": "Noto Sans KR Bold",
+        "size": 13,
+        "height_difference": 0.25
+      },
+      {
+        "member": "demo15_xj.bin",
+        "source": "random:",
+        "text": "무작위:",
+        "source_ink_height": 21,
+        "korean_ink_height": 18.75,
+        "font": "Noto Sans KR Bold",
+        "size": 20,
+        "height_difference": -2.25
+      },
+      {
+        "member": "demo15_xj.bin",
+        "source": "clear:",
+        "text": "지우기:",
+        "source_ink_height": 20,
+        "korean_ink_height": 18.75,
+        "font": "Noto Sans KR Bold",
+        "size": 20,
+        "height_difference": -1.25
+      },
+      {
+        "member": "demo3F_xj.bin",
+        "source": "change engine",
+        "text": "엔진 교체",
+        "source_ink_height": 30,
+        "korean_ink_height": 29.75,
+        "font": "Noto Sans KR Bold",
+        "size": 32,
+        "height_difference": -0.25
+      },
+      {
+        "member": "demo65_xj.bin",
+        "source": "register",
+        "text": "등록",
+        "source_ink_height": 17,
+        "korean_ink_height": 14.75,
+        "font": "Noto Sans KR Bold",
+        "size": 16,
+        "height_difference": -2.25
+      },
+      {
+        "member": "demo1A_xp.bin",
+        "source": "sample",
+        "text": "샘플",
+        "source_ink_height": 14,
+        "korean_ink_height": 14.75,
+        "font": "Noto Sans KR Bold",
+        "size": 16,
+        "height_difference": 0.75
+      },
+      {
+        "member": "demo1A_xp.bin",
+        "source": "load",
+        "text": "로드",
+        "source_ink_height": 14,
+        "korean_ink_height": 12.5,
+        "font": "Noto Sans KR Bold",
+        "size": 16,
+        "height_difference": -1.5
+      },
+      {
+        "member": "demo1A_xp.bin",
+        "source": "save",
+        "text": "저장",
+        "source_ink_height": 14,
+        "korean_ink_height": 15.0,
+        "font": "Noto Sans KR Bold",
+        "size": 16,
+        "height_difference": 1.0
+      },
+      {
+        "member": "demo1A_xp.bin",
+        "source": "exit",
+        "text": "나가기",
+        "source_ink_height": 14,
+        "korean_ink_height": 15.0,
+        "font": "Noto Sans KR Bold",
+        "size": 16,
+        "height_difference": 1.0
+      },
+      {
+        "member": "demo1A_xp.bin",
+        "source": "toolbox",
+        "text": "도구함",
+        "source_ink_height": 13,
+        "korean_ink_height": 12.25,
+        "font": "Noto Sans KR Bold",
+        "size": 13,
+        "height_difference": -0.75
+      },
+      {
+        "member": "demo1A_xp.bin",
+        "source": "size",
+        "text": "크기",
+        "source_ink_height": 9,
+        "korean_ink_height": 12.25,
+        "font": "Noto Sans KR Bold",
+        "size": 13,
+        "height_difference": 3.25
+      },
+      {
+        "member": "demo1A_xp.bin",
+        "source": "zoomup",
+        "text": "확대",
+        "source_ink_height": 12,
+        "korean_ink_height": 12.25,
+        "font": "Noto Sans KR Bold",
+        "size": 13,
+        "height_difference": 0.25
+      },
+      {
+        "member": "demo1A_xp.bin",
+        "source": "zoom out",
+        "text": "축소",
+        "source_ink_height": 12,
+        "korean_ink_height": 12.25,
+        "font": "Noto Sans KR Bold",
+        "size": 13,
+        "height_difference": 0.25
+      },
+      {
+        "member": "demo15_xp.bin",
+        "source": "random:",
+        "text": "무작위:",
+        "source_ink_height": 21,
+        "korean_ink_height": 18.75,
+        "font": "Noto Sans KR Bold",
+        "size": 20,
+        "height_difference": -2.25
+      },
+      {
+        "member": "demo15_xp.bin",
+        "source": "clear:",
+        "text": "지우기:",
+        "source_ink_height": 20,
+        "korean_ink_height": 18.75,
+        "font": "Noto Sans KR Bold",
+        "size": 20,
+        "height_difference": -1.25
+      },
+      {
+        "member": "demo3F_xp.bin",
+        "source": "change engine",
+        "text": "엔진 교체",
+        "source_ink_height": 30,
+        "korean_ink_height": 29.75,
+        "font": "Noto Sans KR Bold",
+        "size": 32,
+        "height_difference": -0.25
+      },
+      {
+        "member": "demo65_xp.bin",
+        "source": "register",
+        "text": "등록",
+        "source_ink_height": 18,
+        "korean_ink_height": 14.75,
+        "font": "Noto Sans KR Bold",
+        "size": 16,
+        "height_difference": -3.25
+      }
+    ],
+    "uniform_course_style": "Noto Sans KR Bold 18, fixed width .88; compact 18 px rows uniformly use size 13",
+    "no_physical_console_test": true
+  },
+  "graphical_instance_limit_checks": 3876,
+  "asset_sha256": {
+    "demo01_xu.bin": "d022980da649d2550a906c2f43c08300c5e33fcf33a5b1e45737685bfeaef445",
+    "demo03_xu.bin": "95cea3d68dc4dcab1619f1a952733cf69c5ca9c3f24a17733b975d16a162663a",
+    "demo04_xu.bin": "2c0db6717a2166d26e5bd18305aea99af70241659d6640229223b0a8ed03b063",
+    "demo05_xu.bin": "4a6c33474c5c7b7953ede01a6c3717d3a9c577e5a7a4292f53bef2499c2d0665",
+    "demo07_xu.bin": "ca91692149165224c31e638a8b771ad39cb14594dfa64e6984c359272a9a48a8",
+    "demo14_xu.bin": "be68050587c71e6a10fdec803797d77d8ebde68619dffeacd55d74ad1e11e958",
+    "demo1A_xu.bin": "e6719b74c005fb45d1a42dea0e6ec2e57334577510dde383fd4958f9301a9faa",
+    "demo2C_xu.bin": "3528dedf6df8b14805649b927cb903778b063a12cd2482688851d7ca08cd547e",
+    "demo15_xu.bin": "d61abfbd7ffddd5458d7632a91a45a160bad09b4924b2157eb7ca8b5cf42521d",
+    "demo41_xu.bin": "0e45b744b11a738742ca192780b034e833cd92e339bbfc5eb4702adc6aa51f00",
+    "demo43_xu.bin": "63c33b8294c192e2cc73b5df9c5c29fd6d600d18a136334889c7c5a60e369695",
+    "demo44_xu.bin": "2523aa5493f6a21d84220bd46d5154bb4bb1d621fb83d72d620797f7697f5ca2",
+    "demo46_xu.bin": "3e0fb2e8ffa0fdc8ca03d942e4282d95761392f3d107a4799fb8ce0e7f9631fa",
+    "demo60_xu.bin": "854222b0cff34be02c49aa240911963a15b825547fa9df34998d8aa3558a392f",
+    "demo61_xu.bin": "cbaee41d761e076cbcf46330069e3b5e105bb5c185d9cf3c3918f3b688e1ebca",
+    "demo62_xu.bin": "2862a73e55b33ffcd496849b54659a69c87b854f76f7b77b64f9184054757b0d",
+    "demo63_xu.bin": "dca770f83ce20a514bedbe5507ddc2ed53116d9e679702c5439e4ba57fd924c7",
+    "demo20_xu.bin": "2171d612388744dc1abcef8f38a1c4507c18688e35638f4c1a4f810eb4e036cd",
+    "gr_item00_xu.bin": "78205bf3c885608db7b8d42a20a863917ba3b4482581a60948aa6ffd1b98d6fb",
+    "demo21_xu.bin": "f9dc6b34fbe8a88cd67a17c69044f07262f082e559226ce361519b29135de3ff",
+    "demo64_xu.bin": "ac65732ce0190697bbc67b69b9c5adce6f8139b2dc4c60a2c661a1e2365b4c4f",
+    "demo40_xu.bin": "84f7efd7b5069ef5d95f991d4e3cd7bde6000aaebb3864d38d420c5e103a4e1e",
+    "demo42_xu.bin": "85c2fa82c175ede9c150bdf500a140ba316e4bc1596d00af34a2eec2d9381b9c",
+    "demo6e_xu.bin": "f9034b77346925d11fd5849b5cf2f4ac458393144cb9eaf1264aa38d42825454",
+    "demo26_xu.bin": "5511621ee6f472283f713d8f48047a5c5eb5437b43182e80b08b7282eef2d167",
+    "demo27_xu.bin": "eaeab9c3a992080960ee6f92394622861eeaf93480029ad2710b5b2b76b3a593",
+    "demo29_xu.bin": "41268844bc24d69301047d36e73c4b70f5eace42dd5c1dd8e9d488196da47e7e",
+    "demo28_xu.bin": "cf66ab3898f3d465e25b6279fbbccbe47d7fbebf452d56866671cb10faa6b394",
+    "demo23_xu.bin": "8df1610a3812275793fd6d884890b9f6fe00509038d671725ddae96c15fa19d3",
+    "demo2B_xu.bin": "bf80632e50c49145b9cb96830079fc5abcf868615862140e73950812bed3109d",
+    "demo01e_xu.bin": "7e2854e72163236e55e1eeb2255db9ae55abe63f8816ab57dc2b216985fb6c07",
+    "demo03e_xu.bin": "fb88efae7b545426459774ebbe790ca90eb682520e75c19676ecb4af0887e568",
+    "demo65_xu.bin": "de5d9dd757e906ae4ab435e7d16a2fb4a6d8dfeae1c8ae380f5abb604a4d506c",
+    "demo17_xu.bin": "dfdfb906685f784233fbbce2b95ba87ae63f04b5ea8cbf7abe9bd52995775b41",
+    "demo24_xu.bin": "98ef2d23712485d679f33b8938f313c18656dfc41f7de989783f4083c4923f18",
+    "demo07e_xu.bin": "54ed3a129c076dafede11973bc2f24c210c0713e713e264139694092fc9e2402",
+    "demo51_xu.bin": "172dffefceabf6ce61780b9742aa167fc7d57576a96bb040d194671fe6d8348f",
+    "demo25_xu.bin": "57efa22ccb52f355422a61e72aec7feaaeabbdae2ef86493e753b0236b7c70de",
+    "demo22_xu.bin": "eae5c914491e9a4689bb4548458e4f9dce54138c7e2213ea05473e809de56903",
+    "demo2D_xu.bin": "a698d7290155a8b9e5bb88a682cf69d0ff5dcc19188a6af7ac699e54716503b6",
+    "demo35_xu.bin": "ecac1d339df93b67406a6271dc32508b5f31e071e3fb036022944bc8df68bc6c",
+    "demo6D_xu.bin": "fe53511cbb05807fd3445d1cf168d4f0d66b216c64ec2005eeaaab03497f55e2",
+    "demo66_xu.bin": "c605e1023b999c00cb89496fb361c4a3f8dc801dbbee0b87a6a76469a1acd21b",
+    "demo30_xu.bin": "e9873c338db77e985e926ee48559d67bafeb32bd3636d76a6a5d5f35187b57d3",
+    "demo31_xu.bin": "4b7d554d2695bb65b2dfe3f754afa865f10e39769805ad23470d98ce7a800e68",
+    "demo32_xu.bin": "f39b83f0522a5e202a51c051094c1f207a0a489a1c0cd672a6302088f75ec75c",
+    "demo3F_xu.bin": "7fe57171526b29d2d9e2a0558eb72febc253d2cc6ba70edaf1bb13076e68358c",
+    "demo2E_xu.bin": "87a8d69474c65b7f6ee9cb0de5630e6b8df265cf57f74e3d468a506b86c4146d",
+    "demo05e_xu.bin": "df6c88e453cca3ae9e21a4fea8cfe6a5353e227bdd1fc2b8cb0d2c67f06753a2",
+    "demo47_xu.bin": "4e2b59f79ff46f41dfca9ff5e33345e14110b81a880611f09934454938c55a64",
+    "demo36_xu.bin": "3539cded8c050a93ac7fac78ce9603551691861160b8a4e694d8e628c7b82efc",
+    "demo01_xj.bin": "01a4ae985840f153309d9312f2174763d3e05b1ebefb2cdc363aa7efaba0253d",
+    "demo03_xj.bin": "536ef8345e70e8cba167181e79bb10a140b6467e6dd54c018740476c1077f4a8",
+    "demo04_xj.bin": "2f3e637a33ec0555956f5633c5ef806b5a737cd645cf385f001b4d3b158ecbc6",
+    "demo05_xj.bin": "d6231a00d2f0294c62a4ec7d3a61014a3a987db66c48f7ba4880178d7a81bc16",
+    "demo07_xj.bin": "4b9ee433be96cffc5848a862dccc5627505400185af01f089ec15e4d3c973589",
+    "demo14_xj.bin": "be68050587c71e6a10fdec803797d77d8ebde68619dffeacd55d74ad1e11e958",
+    "demo1A_xj.bin": "e6719b74c005fb45d1a42dea0e6ec2e57334577510dde383fd4958f9301a9faa",
+    "demo2C_xj.bin": "3528dedf6df8b14805649b927cb903778b063a12cd2482688851d7ca08cd547e",
+    "demo15_xj.bin": "d61abfbd7ffddd5458d7632a91a45a160bad09b4924b2157eb7ca8b5cf42521d",
+    "demo41_xj.bin": "758062a06be6ae2478b93079b33d79a7be5b93397e021f0203649edac5a2bcc0",
+    "demo43_xj.bin": "63c33b8294c192e2cc73b5df9c5c29fd6d600d18a136334889c7c5a60e369695",
+    "demo44_xj.bin": "2523aa5493f6a21d84220bd46d5154bb4bb1d621fb83d72d620797f7697f5ca2",
+    "demo46_xj.bin": "d00c9e9d08003239fab43397ef54f3c473e2bb9c824aebbc054eabcfd9023cd0",
+    "demo60_xj.bin": "73d66a10a9a5409e61137ffe31eb2520423ce272526a63f40ec3c4d010f5788d",
+    "demo61_xj.bin": "cbaee41d761e076cbcf46330069e3b5e105bb5c185d9cf3c3918f3b688e1ebca",
+    "demo62_xj.bin": "2862a73e55b33ffcd496849b54659a69c87b854f76f7b77b64f9184054757b0d",
+    "demo63_xj.bin": "dca770f83ce20a514bedbe5507ddc2ed53116d9e679702c5439e4ba57fd924c7",
+    "demo20_xj.bin": "2171d612388744dc1abcef8f38a1c4507c18688e35638f4c1a4f810eb4e036cd",
+    "gr_item00_xj.bin": "ac1c4f6d3af70c00a7849703953c2f626400049bb8d9ccc1e8830d2a03070a9f",
+    "demo21_xj.bin": "f9dc6b34fbe8a88cd67a17c69044f07262f082e559226ce361519b29135de3ff",
+    "demo64_xj.bin": "0153168174040234d8a4e19615cd59d4f9b67309dc1e290c65f6d0d914e5a2e3",
+    "demo40_xj.bin": "59fe67f98da4ed4c028a441b38df4de5f16203f59d74230af33228a8d584672b",
+    "demo42_xj.bin": "85c2fa82c175ede9c150bdf500a140ba316e4bc1596d00af34a2eec2d9381b9c",
+    "demo6e_xj.bin": "65b5db38244cf7e35f24e4b2afd50c05696070e041d0b61f916c23b7f896e14a",
+    "demo26_xj.bin": "88d540e81b63e952defa96c79d8c65349bfff1b28c12b52302cfab87a2cf3840",
+    "demo27_xj.bin": "eaeab9c3a992080960ee6f92394622861eeaf93480029ad2710b5b2b76b3a593",
+    "demo29_xj.bin": "41268844bc24d69301047d36e73c4b70f5eace42dd5c1dd8e9d488196da47e7e",
+    "demo28_xj.bin": "cf66ab3898f3d465e25b6279fbbccbe47d7fbebf452d56866671cb10faa6b394",
+    "demo23_xj.bin": "701ad0f8516cf09731a7cb7e84f8407dd3180019e1c16567d3b9225fba5e8760",
+    "demo2B_xj.bin": "bf80632e50c49145b9cb96830079fc5abcf868615862140e73950812bed3109d",
+    "demo01e_xj.bin": "7e2854e72163236e55e1eeb2255db9ae55abe63f8816ab57dc2b216985fb6c07",
+    "demo03e_xj.bin": "fb88efae7b545426459774ebbe790ca90eb682520e75c19676ecb4af0887e568",
+    "demo65_xj.bin": "7387e37cf57ac1996fa1f62ddf5d0af9a5ab276f5f4308de50bb0918ae3b2ab9",
+    "demo17_xj.bin": "e32d21900fa8e1197ab0a48545c303ee92a29c7f9e13c9c125ce5f7d0177b25b",
+    "demo24_xj.bin": "fd2bb4b9e4cece30b9e64206a4787ab32a3b3f55ac32dcfd2f5a1f1c0adecfe8",
+    "demo07e_xj.bin": "54ed3a129c076dafede11973bc2f24c210c0713e713e264139694092fc9e2402",
+    "demo51_xj.bin": "172dffefceabf6ce61780b9742aa167fc7d57576a96bb040d194671fe6d8348f",
+    "demo25_xj.bin": "a24cae6add1d0e5f659979b936fd0c4f4c41c1130a66a79c1e053289d0edb7bd",
+    "demo22_xj.bin": "036a788f71adb6e26ad19369b15f4dcc618ffaf16596af4c63fd4391666b39c3",
+    "demo2D_xj.bin": "e5de74f3c468e6ed434a774d670b641f5dc76b1d85ab2b63e40b3a83cf0fb1e0",
+    "demo35_xj.bin": "e70ab7a4baff480a8ec8f9783b901581847a385fbf4a6d93c4449b4f3ce30021",
+    "demo6D_xj.bin": "fe53511cbb05807fd3445d1cf168d4f0d66b216c64ec2005eeaaab03497f55e2",
+    "demo66_xj.bin": "c605e1023b999c00cb89496fb361c4a3f8dc801dbbee0b87a6a76469a1acd21b",
+    "demo30_xj.bin": "7304273f66f3ea4e1922b029848f171d076626c35b702c3979a1c777f083f1ec",
+    "demo31_xj.bin": "af1637e29eb68705fa75269027a93d1408715e5645724b54bfad0ddbfc748b6d",
+    "demo32_xj.bin": "b112e618bcd7508cd1406a1b5384b0a7ea0b192c509080242f37222aea36db40",
+    "demo3F_xj.bin": "4f6b5fbc4d70c00f11d9bedefab90ad5bf39e2cb89537ac5301fafbc74921503",
+    "demo2E_xj.bin": "cc7ec7ab76bd6efa4656c5faf7fc249cd811e7738973170df990a92fa4aa30bb",
+    "demo05e_xj.bin": "df6c88e453cca3ae9e21a4fea8cfe6a5353e227bdd1fc2b8cb0d2c67f06753a2",
+    "demo47_xj.bin": "4e2b59f79ff46f41dfca9ff5e33345e14110b81a880611f09934454938c55a64",
+    "demo36_xj.bin": "9c89c8f3dcbfc2115fcca57ec9641bc780f28db3f726433337b82f1d92fa89ea",
+    "demo01_xp.bin": "3e3ac03ff23e2d86d7438315356eea6b0385ed463a7188d1a1f443b4ea321ca5",
+    "demo03_xp.bin": "937d85675a0d50ab9c64bb96b51a104b8e6e56a6787e22b0c5e8179997ed44f0",
+    "demo04_xp.bin": "2f3e637a33ec0555956f5633c5ef806b5a737cd645cf385f001b4d3b158ecbc6",
+    "demo05_xp.bin": "4a6c33474c5c7b7953ede01a6c3717d3a9c577e5a7a4292f53bef2499c2d0665",
+    "demo07_xp.bin": "ca91692149165224c31e638a8b771ad39cb14594dfa64e6984c359272a9a48a8",
+    "demo14_xp.bin": "be68050587c71e6a10fdec803797d77d8ebde68619dffeacd55d74ad1e11e958",
+    "demo1A_xp.bin": "e6719b74c005fb45d1a42dea0e6ec2e57334577510dde383fd4958f9301a9faa",
+    "demo2C_xp.bin": "3528dedf6df8b14805649b927cb903778b063a12cd2482688851d7ca08cd547e",
+    "demo15_xp.bin": "d61abfbd7ffddd5458d7632a91a45a160bad09b4924b2157eb7ca8b5cf42521d",
+    "demo41_xp.bin": "0e45b744b11a738742ca192780b034e833cd92e339bbfc5eb4702adc6aa51f00",
+    "demo43_xp.bin": "63c33b8294c192e2cc73b5df9c5c29fd6d600d18a136334889c7c5a60e369695",
+    "demo44_xp.bin": "2523aa5493f6a21d84220bd46d5154bb4bb1d621fb83d72d620797f7697f5ca2",
+    "demo46_xp.bin": "3e0fb2e8ffa0fdc8ca03d942e4282d95761392f3d107a4799fb8ce0e7f9631fa",
+    "demo60_xp.bin": "854222b0cff34be02c49aa240911963a15b825547fa9df34998d8aa3558a392f",
+    "demo61_xp.bin": "cbaee41d761e076cbcf46330069e3b5e105bb5c185d9cf3c3918f3b688e1ebca",
+    "demo62_xp.bin": "2862a73e55b33ffcd496849b54659a69c87b854f76f7b77b64f9184054757b0d",
+    "demo63_xp.bin": "dca770f83ce20a514bedbe5507ddc2ed53116d9e679702c5439e4ba57fd924c7",
+    "demo20_xp.bin": "2171d612388744dc1abcef8f38a1c4507c18688e35638f4c1a4f810eb4e036cd",
+    "gr_item00_xp.bin": "78205bf3c885608db7b8d42a20a863917ba3b4482581a60948aa6ffd1b98d6fb",
+    "demo21_xp.bin": "f9dc6b34fbe8a88cd67a17c69044f07262f082e559226ce361519b29135de3ff",
+    "demo64_xp.bin": "ac65732ce0190697bbc67b69b9c5adce6f8139b2dc4c60a2c661a1e2365b4c4f",
+    "demo40_xp.bin": "84f7efd7b5069ef5d95f991d4e3cd7bde6000aaebb3864d38d420c5e103a4e1e",
+    "demo42_xp.bin": "85c2fa82c175ede9c150bdf500a140ba316e4bc1596d00af34a2eec2d9381b9c",
+    "demo6e_xp.bin": "6caabcd9b998ef15d75ee26692f605885af4f308676c864558bf6475e2c1d380",
+    "demo26_xp.bin": "88d540e81b63e952defa96c79d8c65349bfff1b28c12b52302cfab87a2cf3840",
+    "demo27_xp.bin": "eaeab9c3a992080960ee6f92394622861eeaf93480029ad2710b5b2b76b3a593",
+    "demo29_xp.bin": "41268844bc24d69301047d36e73c4b70f5eace42dd5c1dd8e9d488196da47e7e",
+    "demo28_xp.bin": "cf66ab3898f3d465e25b6279fbbccbe47d7fbebf452d56866671cb10faa6b394",
+    "demo23_xp.bin": "701ad0f8516cf09731a7cb7e84f8407dd3180019e1c16567d3b9225fba5e8760",
+    "demo2B_xp.bin": "bf80632e50c49145b9cb96830079fc5abcf868615862140e73950812bed3109d",
+    "demo01e_xp.bin": "7e2854e72163236e55e1eeb2255db9ae55abe63f8816ab57dc2b216985fb6c07",
+    "demo03e_xp.bin": "fb88efae7b545426459774ebbe790ca90eb682520e75c19676ecb4af0887e568",
+    "demo65_xp.bin": "de5d9dd757e906ae4ab435e7d16a2fb4a6d8dfeae1c8ae380f5abb604a4d506c",
+    "demo17_xp.bin": "dfdfb906685f784233fbbce2b95ba87ae63f04b5ea8cbf7abe9bd52995775b41",
+    "demo24_xp.bin": "9cd4341aa13d75c564b69a197cc0e730c991914bf5e705868035f7897d409136",
+    "demo07e_xp.bin": "54ed3a129c076dafede11973bc2f24c210c0713e713e264139694092fc9e2402",
+    "demo51_xp.bin": "172dffefceabf6ce61780b9742aa167fc7d57576a96bb040d194671fe6d8348f",
+    "demo25_xp.bin": "57efa22ccb52f355422a61e72aec7feaaeabbdae2ef86493e753b0236b7c70de",
+    "demo22_xp.bin": "fcf7d5267c1c4c6e66506d562ee9b33a1a52cad85f16b8becc60687d508a7816",
+    "demo2D_xp.bin": "bbef6be391e9994d197bc479fe30244a162d914027636dc3beda4240eca10361",
+    "demo35_xp.bin": "36959e2f9b8aa1389497714d0ca6869efacc0e2c30d131fc6685e4f109a04cc9",
+    "demo6D_xp.bin": "fe53511cbb05807fd3445d1cf168d4f0d66b216c64ec2005eeaaab03497f55e2",
+    "demo66_xp.bin": "c605e1023b999c00cb89496fb361c4a3f8dc801dbbee0b87a6a76469a1acd21b",
+    "demo30_xp.bin": "e9873c338db77e985e926ee48559d67bafeb32bd3636d76a6a5d5f35187b57d3",
+    "demo31_xp.bin": "4b7d554d2695bb65b2dfe3f754afa865f10e39769805ad23470d98ce7a800e68",
+    "demo32_xp.bin": "f39b83f0522a5e202a51c051094c1f207a0a489a1c0cd672a6302088f75ec75c",
+    "demo3F_xp.bin": "212b0d3c1b1b0b86750787ef31f295433c94d65ed316ca7e359d86a1c0e64d08",
+    "demo2E_xp.bin": "87a8d69474c65b7f6ee9cb0de5630e6b8df265cf57f74e3d468a506b86c4146d",
+    "demo05e_xp.bin": "df6c88e453cca3ae9e21a4fea8cfe6a5353e227bdd1fc2b8cb0d2c67f06753a2",
+    "demo47_xp.bin": "4e2b59f79ff46f41dfca9ff5e33345e14110b81a880611f09934454938c55a64",
+    "demo36_xp.bin": "3539cded8c050a93ac7fac78ce9603551691861160b8a4e694d8e628c7b82efc"
+  },
+  "audit_limit": "Source pixels, packed bytes and native UV checks. No physical Xbox test. Shifted UV candidates require explicit review."
+}

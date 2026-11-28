@@ -1,0 +1,1177 @@
+{
+  "version": "0.96",
+  "passed": true,
+  "scope": "Data and isolated native-code checks only; no physical console test",
+  "original_xbe_sha256": "581b44ace4726240610ab506147fc4277f9f07ab478f314efb047fb3b5a59378",
+  "release_xbe_sha256": "7aee2c109b9e105c066f78374b270e4a409fbce4c958868269e47dc8e243123b",
+  "disc_files": 514,
+  "unchanged_files_against_original": 508,
+  "changed_files_against_original": [
+    "default.xbe",
+    "src/afs/afs01_xj.afs",
+    "src/afs/afs01_xp.afs",
+    "src/afs/afs01_xu.afs",
+    "src/afs/afs02.afs",
+    "media/Fonts/font.xpr"
+  ],
+  "original_section_addresses_sizes_flags_preserved": true,
+  "verified_section_hashes": 21,
+  "nonoverlapping_xbe_sections": true,
+  "original_entry_imports_certificate_preserved": true,
+  "unchanged_sdk_dsp_sections": [
+    "D3D",
+    "D3DX",
+    "XGRPH",
+    "DSOUND",
+    "XNET",
+    "XONLINE",
+    "PSGSFD00",
+    "PSGSFD_I",
+    "PSGSFD_B",
+    "PSGSFD_P",
+    "XPP",
+    "DOLBY",
+    "XON_RD",
+    ".data1",
+    "$$XTIMAGE",
+    "$$XSIMAGE",
+    ".XTLID"
+  ],
+  "added_section": {
+    "va": "0x97d000",
+    "bytes": 145231,
+    "mapped_pages_bytes": 147456
+  },
+  "image_end_va": "0x9a074f",
+  "afs": [
+    {
+      "archive": "afs01_xu.afs",
+      "members": 729,
+      "toc_order_names_preserved": true,
+      "sector_aligned_nonoverlapping": true,
+      "filename_table_at_end": true
+    },
+    {
+      "archive": "afs01_xj.afs",
+      "members": 729,
+      "toc_order_names_preserved": true,
+      "sector_aligned_nonoverlapping": true,
+      "filename_table_at_end": true
+    },
+    {
+      "archive": "afs01_xp.afs",
+      "members": 729,
+      "toc_order_names_preserved": true,
+      "sector_aligned_nonoverlapping": true,
+      "filename_table_at_end": true
+    },
+    {
+      "archive": "afs02.afs",
+      "members": 106,
+      "toc_order_names_preserved": true,
+      "sector_aligned_nonoverlapping": true,
+      "filename_table_at_end": true
+    }
+  ],
+  "original_model_expanded_sizes_and_texture_dimensions_palettes_preserved": true,
+  "native_64k_model_load_boundaries_checked": 162,
+  "primary_font": {
+    "bytes": 437976,
+    "glyphs": 4070,
+    "glyph_limit": 4096,
+    "bitmap_offset": 30976,
+    "font_slot_bytes": 438016,
+    "following_native_buffer_not_overlapped": true,
+    "original_japanese_font_slot_bytes": 780800,
+    "native_context_bytes": 851968,
+    "last_metadata_end_offset": 468736,
+    "canary_preserved": true
+  },
+  "mail_fixed_slots": [
+    {
+      "name": "mail_tbl00.bin",
+      "bytes": 237440,
+      "native_slot": 327680,
+      "remaining_bytes": 90240,
+      "records": 37
+    },
+    {
+      "name": "mail_tbl00_e.bin",
+      "bytes": 237440,
+      "native_slot": 327680,
+      "remaining_bytes": 90240,
+      "records": 37
+    },
+    {
+      "name": "mail_tbl01.bin",
+      "bytes": 206772,
+      "native_slot": 327680,
+      "remaining_bytes": 120908,
+      "records": 17
+    },
+    {
+      "name": "mail_tbl01_e.bin",
+      "bytes": 206772,
+      "native_slot": 327680,
+      "remaining_bytes": 120908,
+      "records": 17
+    },
+    {
+      "name": "mail_tbl02.bin",
+      "bytes": 290780,
+      "native_slot": 327680,
+      "remaining_bytes": 36900,
+      "records": 15
+    },
+    {
+      "name": "mail_tbl02_e.bin",
+      "bytes": 290780,
+      "native_slot": 327680,
+      "remaining_bytes": 36900,
+      "records": 15
+    },
+    {
+      "name": "mail_tbl03.bin",
+      "bytes": 112016,
+      "native_slot": 327680,
+      "remaining_bytes": 215664,
+      "records": 8
+    },
+    {
+      "name": "mail_tbl03_e.bin",
+      "bytes": 112016,
+      "native_slot": 327680,
+      "remaining_bytes": 215664,
+      "records": 8
+    },
+    {
+      "name": "mail_tbl04.bin",
+      "bytes": 3269,
+      "native_slot": 4096,
+      "remaining_bytes": 827,
+      "records": 77
+    },
+    {
+      "name": "mail_tbl04_e.bin",
+      "bytes": 3269,
+      "native_slot": 4096,
+      "remaining_bytes": 827,
+      "records": 77
+    }
+  ],
+  "network_font": {
+    "old_file_bytes": 36864,
+    "file_bytes": 245760,
+    "texture_bytes": 131072,
+    "texture_format": "native swizzled ARGB4444",
+    "original_latin_texels_preserved": true
+  },
+  "native_checks": {
+    "captions_and_native_xpr_parser": {
+      "caption_cases": [
+        {
+          "word": "나가기",
+          "input_size": 20,
+          "input_style": 0,
+          "kind": "control",
+          "draws": 1,
+          "output_size": 20,
+          "state_and_registers_restored": true
+        },
+        {
+          "word": "나가기",
+          "input_size": 24,
+          "input_style": 0,
+          "kind": "control",
+          "draws": 1,
+          "output_size": 24,
+          "state_and_registers_restored": true
+        },
+        {
+          "word": "나가기",
+          "input_size": 28,
+          "input_style": 0,
+          "kind": "control",
+          "draws": 1,
+          "output_size": 28,
+          "state_and_registers_restored": true
+        },
+        {
+          "word": "나가기",
+          "input_size": 32,
+          "input_style": 0,
+          "kind": "control",
+          "draws": 1,
+          "output_size": 32,
+          "state_and_registers_restored": true
+        },
+        {
+          "word": "취소",
+          "input_size": 22,
+          "input_style": 1,
+          "kind": "control",
+          "draws": 9,
+          "output_size": 20,
+          "state_and_registers_restored": true
+        },
+        {
+          "word": "확인:",
+          "input_size": 20,
+          "input_style": 1,
+          "kind": "control",
+          "draws": 9,
+          "output_size": 20,
+          "state_and_registers_restored": true
+        },
+        {
+          "word": "계속",
+          "input_size": 22,
+          "input_style": 1,
+          "kind": "pause",
+          "draws": 1,
+          "output_size": 22,
+          "state_and_registers_restored": true
+        },
+        {
+          "word": "재도전",
+          "input_size": 22,
+          "input_style": 1,
+          "kind": "pause",
+          "draws": 1,
+          "output_size": 22,
+          "state_and_registers_restored": true
+        },
+        {
+          "word": "표시",
+          "input_size": 22,
+          "input_style": 1,
+          "kind": "pause",
+          "draws": 1,
+          "output_size": 22,
+          "state_and_registers_restored": true
+        },
+        {
+          "word": "나가기",
+          "input_size": 22,
+          "input_style": 1,
+          "kind": "pause",
+          "draws": 1,
+          "output_size": 22,
+          "state_and_registers_restored": true
+        },
+        {
+          "word": "예",
+          "input_size": 22,
+          "input_style": 1,
+          "kind": "pause",
+          "draws": 1,
+          "output_size": 22,
+          "state_and_registers_restored": true
+        },
+        {
+          "word": "아니오",
+          "input_size": 22,
+          "input_style": 1,
+          "kind": "pause",
+          "draws": 1,
+          "output_size": 22,
+          "state_and_registers_restored": true
+        },
+        {
+          "word": "다시 시작",
+          "input_size": 22,
+          "input_style": 1,
+          "kind": "pause",
+          "draws": 1,
+          "output_size": 22,
+          "state_and_registers_restored": true
+        },
+        {
+          "word": "다시 불러오기",
+          "input_size": 22,
+          "input_style": 1,
+          "kind": "pause",
+          "draws": 1,
+          "output_size": 22,
+          "state_and_registers_restored": true
+        },
+        {
+          "word": "Mustang GT",
+          "input_size": 22,
+          "input_style": 1,
+          "kind": "unchanged",
+          "draws": 1,
+          "output_size": 22,
+          "state_and_registers_restored": true
+        },
+        {
+          "word": "아니오를 선택합니다.",
+          "input_size": 22,
+          "input_style": 1,
+          "kind": "unchanged",
+          "draws": 1,
+          "output_size": 22,
+          "state_and_registers_restored": true
+        },
+        {
+          "word": "나가기 옵션",
+          "input_size": 22,
+          "input_style": 1,
+          "kind": "unchanged",
+          "draws": 1,
+          "output_size": 22,
+          "state_and_registers_restored": true
+        }
+      ],
+      "network_font_native_parser_passed": true,
+      "network_hangul_checked": 51,
+      "network_latin_mapping_retained": true,
+      "network_maximum": 54616,
+      "passed": true
+    },
+    "native_palette_lock_and_abi": {
+      "passed": true,
+      "cases": [
+        {
+          "case": "all",
+          "palettes_updated": 32,
+          "only_unused_entry_4_changed": true,
+          "all_four_visible_colors_and_other_entries_preserved": true,
+          "registers_flags_and_original_call_stack_preserved": true
+        },
+        {
+          "case": "repeat",
+          "palettes_updated": 32,
+          "only_unused_entry_4_changed": true,
+          "all_four_visible_colors_and_other_entries_preserved": true,
+          "registers_flags_and_original_call_stack_preserved": true
+        },
+        {
+          "case": "missing_handles",
+          "palettes_updated": 16,
+          "only_unused_entry_4_changed": true,
+          "all_four_visible_colors_and_other_entries_preserved": true,
+          "registers_flags_and_original_call_stack_preserved": true
+        },
+        {
+          "case": "missing_objects",
+          "palettes_updated": 16,
+          "only_unused_entry_4_changed": true,
+          "all_four_visible_colors_and_other_entries_preserved": true,
+          "registers_flags_and_original_call_stack_preserved": true
+        },
+        {
+          "case": "null_context",
+          "palettes_updated": 0,
+          "only_unused_entry_4_changed": true,
+          "all_four_visible_colors_and_other_entries_preserved": true,
+          "registers_flags_and_original_call_stack_preserved": true
+        }
+      ],
+      "native_palette_lock_executed": true,
+      "palette_lock_flags": 32,
+      "no_palette_fence_wait": true,
+      "original_font_upload_tail_callee": 1175040,
+      "glyph_texels_and_uvs_untouched": true,
+      "no_frame_or_draw_cache_clears": true
+    },
+    "native_utf8_parser": {
+      "passed": true,
+      "old_failure_reproduced": true,
+      "old_photographed_lines": [
+        "레이스 상대가 도착할 때까지<BR>",
+        "대기실에서 기다립니다."
+      ],
+      "verified_cases": [
+        {
+          "id": "30B234",
+          "lines": [
+            "현재 상태는 오프라인입니다."
+          ],
+          "positions": [
+            [
+              138.0,
+              361.0
+            ]
+          ],
+          "size": [
+            20.0
+          ]
+        },
+        {
+          "id": "30B260",
+          "lines": [
+            "현재 상태는 온라인입니다."
+          ],
+          "positions": [
+            [
+              138.0,
+              361.0
+            ]
+          ],
+          "size": [
+            20.0
+          ]
+        },
+        {
+          "id": "30B290",
+          "lines": [
+            "Suzuka, Tamiya Circuit,",
+            "US Dirt Track, US Speed Way를 달릴 수 있습니다."
+          ],
+          "positions": [
+            [
+              138.0,
+              361.0
+            ],
+            [
+              138.0,
+              383.0
+            ]
+          ],
+          "size": [
+            20.0,
+            20.0
+          ]
+        },
+        {
+          "id": "30B2F8",
+          "lines": [
+            "서부 Tokyo, 동부 Tokyo(맑음/비),",
+            "Osaka 고속도로를 달릴 수 있습니다."
+          ],
+          "positions": [
+            [
+              138.0,
+              361.0
+            ],
+            [
+              138.0,
+              383.0
+            ]
+          ],
+          "size": [
+            20.0,
+            20.0
+          ]
+        },
+        {
+          "id": "30B350",
+          "lines": [
+            "Akagi와 Ura Rokko의",
+            "업힐·다운힐 코스를 달릴 수 있습니다."
+          ],
+          "positions": [
+            [
+              138.0,
+              361.0
+            ],
+            [
+              138.0,
+              383.0
+            ]
+          ],
+          "size": [
+            20.0,
+            20.0
+          ]
+        },
+        {
+          "id": "30B3B8",
+          "lines": [
+            "참가 신청을 접수했습니다.",
+            "대기해 주세요. (호스트가",
+            "시작을 선택하면 온라인 경기를 시작합니다.)"
+          ],
+          "positions": [
+            [
+              138.0,
+              361.0
+            ],
+            [
+              138.0,
+              383.0
+            ],
+            [
+              138.0,
+              405.0
+            ]
+          ],
+          "size": [
+            20.0,
+            20.0,
+            20.0
+          ]
+        },
+        {
+          "id": "30B440",
+          "lines": [
+            "참가 신청을 접수했습니다.",
+            "대기해 주세요. (호스트가",
+            "시작을 선택하면 클럽 모임을 시작합니다.)"
+          ],
+          "positions": [
+            [
+              138.0,
+              361.0
+            ],
+            [
+              138.0,
+              383.0
+            ],
+            [
+              138.0,
+              405.0
+            ]
+          ],
+          "size": [
+            20.0,
+            20.0,
+            20.0
+          ]
+        },
+        {
+          "id": "30B4C8",
+          "lines": [
+            "클럽 모임을 시작합니다."
+          ],
+          "positions": [
+            [
+              138.0,
+              361.0
+            ]
+          ],
+          "size": [
+            20.0
+          ]
+        },
+        {
+          "id": "30B4EC",
+          "lines": [
+            "참가를 취소합니다."
+          ],
+          "positions": [
+            [
+              138.0,
+              361.0
+            ]
+          ],
+          "size": [
+            20.0
+          ]
+        },
+        {
+          "id": "30B508",
+          "lines": [
+            "관전 신청을 접수했습니다.",
+            "대기해 주세요. (호스트가",
+            "시작을 선택하면 온라인 경기를 시작합니다.)"
+          ],
+          "positions": [
+            [
+              138.0,
+              361.0
+            ],
+            [
+              138.0,
+              383.0
+            ],
+            [
+              138.0,
+              405.0
+            ]
+          ],
+          "size": [
+            20.0,
+            20.0,
+            20.0
+          ]
+        },
+        {
+          "id": "30B598",
+          "lines": [
+            "참가 신청을 접수했습니다.",
+            "대기해 주세요. (호스트가",
+            "시작을 선택하면 온라인 경기를 시작합니다.)"
+          ],
+          "positions": [
+            [
+              138.0,
+              361.0
+            ],
+            [
+              138.0,
+              383.0
+            ],
+            [
+              138.0,
+              405.0
+            ]
+          ],
+          "size": [
+            20.0,
+            20.0,
+            20.0
+          ]
+        },
+        {
+          "id": "30B624",
+          "lines": [
+            "레이스를 시작합니다."
+          ],
+          "positions": [
+            [
+              138.0,
+              361.0
+            ]
+          ],
+          "size": [
+            20.0
+          ]
+        },
+        {
+          "id": "30B640",
+          "lines": [
+            "클럽 모임에 참가할 수 있습니다."
+          ],
+          "positions": [
+            [
+              138.0,
+              361.0
+            ]
+          ],
+          "size": [
+            20.0
+          ]
+        },
+        {
+          "id": "30B66C",
+          "lines": [
+            "참가 가능한 클럽 목록을 봅니다."
+          ],
+          "positions": [
+            [
+              138.0,
+              361.0
+            ]
+          ],
+          "size": [
+            20.0
+          ]
+        },
+        {
+          "id": "30B6A0",
+          "lines": [
+            "레이스를 관전할 수 있습니다."
+          ],
+          "positions": [
+            [
+              138.0,
+              361.0
+            ]
+          ],
+          "size": [
+            20.0
+          ]
+        },
+        {
+          "id": "30B6C4",
+          "lines": [
+            "레이스에 참가할 수 있습니다."
+          ],
+          "positions": [
+            [
+              138.0,
+              361.0
+            ]
+          ],
+          "size": [
+            20.0
+          ]
+        },
+        {
+          "id": "30B6E8",
+          "lines": [
+            "코스를 설정합니다."
+          ],
+          "positions": [
+            [
+              138.0,
+              361.0
+            ]
+          ],
+          "size": [
+            20.0
+          ]
+        },
+        {
+          "id": "30B704",
+          "lines": [
+            "클럽을 만들려면 빈자리를 선택하세요."
+          ],
+          "positions": [
+            [
+              138.0,
+              361.0
+            ]
+          ],
+          "size": [
+            20.0
+          ]
+        },
+        {
+          "id": "30B734",
+          "lines": [
+            "규칙을 설정합니다."
+          ],
+          "positions": [
+            [
+              138.0,
+              361.0
+            ]
+          ],
+          "size": [
+            20.0
+          ]
+        },
+        {
+          "id": "30B750",
+          "lines": [
+            "방을 만들려면 빈자리를 선택하세요."
+          ],
+          "positions": [
+            [
+              138.0,
+              361.0
+            ]
+          ],
+          "size": [
+            20.0
+          ]
+        },
+        {
+          "id": "30B780",
+          "lines": [
+            "이전 화면으로 돌아갑니다."
+          ],
+          "positions": [
+            [
+              138.0,
+              361.0
+            ]
+          ],
+          "size": [
+            20.0
+          ]
+        },
+        {
+          "id": "30B7A8",
+          "lines": [
+            "게시된 모든 레이스를",
+            "확인할 수 있습니다."
+          ],
+          "positions": [
+            [
+              138.0,
+              361.0
+            ],
+            [
+              138.0,
+              383.0
+            ]
+          ],
+          "size": [
+            20.0,
+            20.0
+          ]
+        },
+        {
+          "id": "30B7E4",
+          "lines": [
+            "상태를 오프라인으로 설정합니다."
+          ],
+          "positions": [
+            [
+              138.0,
+              361.0
+            ]
+          ],
+          "size": [
+            20.0
+          ]
+        },
+        {
+          "id": "30B80C",
+          "lines": [
+            "상태를 온라인으로 설정합니다."
+          ],
+          "positions": [
+            [
+              138.0,
+              361.0
+            ]
+          ],
+          "size": [
+            20.0
+          ]
+        },
+        {
+          "id": "30B834",
+          "lines": [
+            "Xbox Live에서 로그아웃합니다."
+          ],
+          "positions": [
+            [
+              138.0,
+              361.0
+            ]
+          ],
+          "size": [
+            20.0
+          ]
+        },
+        {
+          "id": "30B86C",
+          "lines": [
+            "온라인 상태를 설정합니다."
+          ],
+          "positions": [
+            [
+              138.0,
+              361.0
+            ]
+          ],
+          "size": [
+            20.0
+          ]
+        },
+        {
+          "id": "30B88C",
+          "lines": [
+            "랭킹을 표시합니다."
+          ],
+          "positions": [
+            [
+              138.0,
+              361.0
+            ]
+          ],
+          "size": [
+            20.0
+          ]
+        },
+        {
+          "id": "30B8B0",
+          "lines": [
+            "모임에 올 친구가 도착할 때까지",
+            "대기실에서 기다립니다."
+          ],
+          "positions": [
+            [
+              138.0,
+              361.0
+            ],
+            [
+              138.0,
+              383.0
+            ]
+          ],
+          "size": [
+            20.0,
+            20.0
+          ]
+        },
+        {
+          "id": "30B900",
+          "lines": [
+            "레이스 상대가 도착할 때까지",
+            "대기실에서 기다립니다."
+          ],
+          "positions": [
+            [
+              138.0,
+              361.0
+            ],
+            [
+              138.0,
+              383.0
+            ]
+          ],
+          "size": [
+            20.0,
+            20.0
+          ]
+        },
+        {
+          "id": "30B950",
+          "lines": [
+            "레이스 상대를 빠르게 찾습니다."
+          ],
+          "positions": [
+            [
+              138.0,
+              361.0
+            ]
+          ],
+          "size": [
+            20.0
+          ]
+        },
+        {
+          "id": "30B290",
+          "lines": [
+            "Suzuka, Tamiya 서킷과",
+            "미국 더트 트랙·스피드웨이를 달립니다."
+          ],
+          "positions": [
+            [
+              138.0,
+              361.0
+            ],
+            [
+              138.0,
+              383.0
+            ]
+          ],
+          "size": [
+            20.0,
+            20.0
+          ]
+        },
+        {
+          "id": "30B290",
+          "lines": [
+            "스즈카·타미야 서킷과 미국 더트 트랙,",
+            "미국 스피드웨이에서 달릴 수 있습니다."
+          ],
+          "positions": [
+            [
+              138.0,
+              361.0
+            ],
+            [
+              138.0,
+              383.0
+            ]
+          ],
+          "size": [
+            20.0,
+            20.0
+          ]
+        },
+        {
+          "id": "30B2F8",
+          "lines": [
+            "도쿄 서부·동부(맑음/비)와",
+            "오사카 고속도로를 달릴 수 있습니다."
+          ],
+          "positions": [
+            [
+              138.0,
+              361.0
+            ],
+            [
+              138.0,
+              383.0
+            ]
+          ],
+          "size": [
+            20.0,
+            20.0
+          ]
+        },
+        {
+          "id": "30B350",
+          "lines": [
+            "아카기와 우라 롯코 코스의",
+            "업힐·다운힐을 달릴 수 있습니다."
+          ],
+          "positions": [
+            [
+              138.0,
+              361.0
+            ],
+            [
+              138.0,
+              383.0
+            ]
+          ],
+          "size": [
+            20.0,
+            20.0
+          ]
+        },
+        {
+          "id": "30B3B8",
+          "lines": [
+            "참가 신청을 접수했습니다.",
+            "호스트가 시작을 선택하면",
+            "온라인 경기가 시작됩니다. 대기해 주세요."
+          ],
+          "positions": [
+            [
+              138.0,
+              361.0
+            ],
+            [
+              138.0,
+              383.0
+            ],
+            [
+              138.0,
+              405.0
+            ]
+          ],
+          "size": [
+            20.0,
+            20.0,
+            20.0
+          ]
+        },
+        {
+          "id": "30B440",
+          "lines": [
+            "참가 신청을 접수했습니다.",
+            "호스트가 시작을 선택하면",
+            "클럽 모임이 시작됩니다. 대기해 주세요."
+          ],
+          "positions": [
+            [
+              138.0,
+              361.0
+            ],
+            [
+              138.0,
+              383.0
+            ],
+            [
+              138.0,
+              405.0
+            ]
+          ],
+          "size": [
+            20.0,
+            20.0,
+            20.0
+          ]
+        },
+        {
+          "id": "30B508",
+          "lines": [
+            "관전 신청을 접수했습니다.",
+            "호스트가 시작을 선택하면",
+            "온라인 경기가 시작됩니다. 대기해 주세요."
+          ],
+          "positions": [
+            [
+              138.0,
+              361.0
+            ],
+            [
+              138.0,
+              383.0
+            ],
+            [
+              138.0,
+              405.0
+            ]
+          ],
+          "size": [
+            20.0,
+            20.0,
+            20.0
+          ]
+        },
+        {
+          "id": "30B598",
+          "lines": [
+            "참가 신청을 접수했습니다.",
+            "호스트가 시작을 선택하면",
+            "온라인 경기가 시작됩니다. 대기해 주세요."
+          ],
+          "positions": [
+            [
+              138.0,
+              361.0
+            ],
+            [
+              138.0,
+              383.0
+            ],
+            [
+              138.0,
+              405.0
+            ]
+          ],
+          "size": [
+            20.0,
+            20.0,
+            20.0
+          ]
+        },
+        {
+          "id": "30B88C",
+          "lines": [
+            "순위를 표시합니다."
+          ],
+          "positions": [
+            [
+              138.0,
+              361.0
+            ]
+          ],
+          "size": [
+            20.0
+          ]
+        },
+        {
+          "id": "mixed-width",
+          "lines": [
+            "한글 ASCII 12",
+            "두 번째 줄입니다."
+          ],
+          "positions": [
+            [
+              138.0,
+              361.0
+            ],
+            [
+              138.0,
+              383.0
+            ]
+          ],
+          "size": [
+            20.0,
+            20.0
+          ]
+        },
+        {
+          "id": "utf8-latin",
+          "lines": [
+            "café français",
+            "한글 설명입니다."
+          ],
+          "positions": [
+            [
+              138.0,
+              361.0
+            ],
+            [
+              138.0,
+              383.0
+            ]
+          ],
+          "size": [
+            20.0,
+            20.0
+          ]
+        }
+      ],
+      "ascii_rendering_identical": true,
+      "actual_native_parser_and_fpu_line_positions_executed": true
+    }
+  },
+  "physical_console_test_performed": false,
+  "whole_game_peak_ram_measured": false,
+  "conclusion": "No failing structural or checked allocation constraint found; physical runtime compatibility is not proven."
+}
