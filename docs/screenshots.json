@@ -1,0 +1,86 @@
+{
+  "version": "0.95",
+  "captured_date": "2026-11-28",
+  "game_iso_sha256": "dd38cf131af1ab5f0c0e6e0294d503e0695a2d36839af157896d1a25ddb261c3",
+  "game_crop": [
+    1,
+    62,
+    1281,
+    958
+  ],
+  "content_retouched": false,
+  "screenshots": [
+    {
+      "path": "docs/images/00-title.png",
+      "size": [
+        1280,
+        896
+      ],
+      "sha256": "3358bebeeaac03e2a53468d3f9e37eba56bd1d98d362164c460f3cc77a28eaab",
+      "kind": "actual v0.95 XISO on xemu 0.8.135"
+    },
+    {
+      "path": "docs/images/01-main-menu.png",
+      "size": [
+        1280,
+        896
+      ],
+      "sha256": "c0b23d6b559418f85cef1ecbcf763cd42fedb86636ed1b11f60632a2a1cc8a85",
+      "kind": "actual v0.95 XISO on xemu 0.8.135"
+    },
+    {
+      "path": "docs/images/02-garage.png",
+      "size": [
+        1280,
+        896
+      ],
+      "sha256": "e7237c7728c5d370001a35b8492bfcb681edcd4118a6c45183fc244fcb18442d",
+      "kind": "actual v0.95 XISO on xemu 0.8.135"
+    },
+    {
+      "path": "docs/images/03-tuning.png",
+      "size": [
+        1280,
+        896
+      ],
+      "sha256": "d04fbbd93607ffa9f01fa780a52efc8efa9c9aaaf073e887ad57edc26a8b6545",
+      "kind": "actual v0.95 XISO on xemu 0.8.135"
+    },
+    {
+      "path": "docs/images/04-tuning-guide.png",
+      "size": [
+        1280,
+        896
+      ],
+      "sha256": "054a70e3eec7943acce7f594128d7ab71135cbcb14623fadf1ccc1e576df1064",
+      "kind": "actual v0.95 XISO on xemu 0.8.135"
+    },
+    {
+      "path": "docs/images/05-mail-list.png",
+      "size": [
+        1280,
+        896
+      ],
+      "sha256": "7ab4e57470293f334daddf7c9e865a670007de0a0ecf231721643baccffc70f5",
+      "kind": "actual v0.95 XISO on xemu 0.8.135"
+    },
+    {
+      "path": "docs/images/06-mail-body.png",
+      "size": [
+        1280,
+        896
+      ],
+      "sha256": "e84ea355253d01fdd0037406d097f112341273be1933cb54be99741f12dd6e99",
+      "kind": "actual v0.95 XISO on xemu 0.8.135"
+    },
+    {
+      "path": "docs/images/patcher.png",
+      "size": [
+        842,
+        652
+      ],
+      "sha256": "03657518c325534363d4722ba1a4f2d23c09e2f49bb65f91c2e4472ac959526c",
+      "kind": "native Windows patcher window"
+    }
+  ]
+}

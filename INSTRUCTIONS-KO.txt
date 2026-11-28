@@ -1,0 +1,42 @@
+아우토 모델리스타 Xbox 한글 패치 v0.95
+
+배포 페이지
+https://github.com/OldManCraveGuitars-bit/XBOX-Auto-Modellista-Kr/releases/tag/v0.95
+
+1. Windows 10/11 x64에서 XBOX-Auto-Modellista-Kr-Patcher-v0.95.exe를 실행합니다.
+2. 원본 XISO를 선택합니다.
+3. 약 2 GB의 여유 공간이 있는 위치에 새 파일 이름을 지정합니다.
+4. 한글 패치 적용을 누르고 완료 메시지를 기다립니다.
+
+원본을 보존하고 새 XISO를 생성합니다. 기존 파일은 덮어쓰지 않습니다.
+Python이나 별도 패치 프로그램 설치는 필요 없습니다.
+
+대상 원본
+Auto Modellista (USA, Japan) (En,Ja,Fr,De,Es,It).xiso.iso
+1,615,659,008 바이트
+SHA-256:
+3643799a4218f6739c3c2223481036c8c496f2de49f2554efe37b37880ff299e
+
+완성 XISO
+Auto-Modellista-Kr-v0.95.xiso.iso
+1,618,542,592 바이트
+SHA-256:
+dd38cf131af1ab5f0c0e6e0294d503e0695a2d36839af157896d1a25ddb261c3
+
+배포 EXE SHA-256:
+350432d9d338e37ede283b30b38faf811e7cdcb9cf1448a5a9a4fe5f9844fb9f
+
+원본 크기나 해시가 다르면 지원하지 않는 덤프입니다.
+패처는 원본 및 완성 파일의 SHA-256을 자동으로 확인합니다.
+
+완성 EXE의 전체 ISO 적용·해시 검증 및 원본 보존을 확인했습니다.
+xemu에서 새 부팅·저장 데이터 로드·메뉴 이동을 확인했습니다.
+이번 검수에서 Xbox 실기 테스트는 하지 않았습니다.
+모든 모드의 장시간 실행 및 온라인 서비스 연결은 보증하지 않습니다.
+
+원본 게임 이미지와 완성 게임 이미지는 배포하지 않습니다.
+원작: CAPCOM 및 각 권리자. 비공식 팬 번역 패치입니다.
+패처 소스 및 빌드 스크립트: MIT. 함께 제공하는 LICENSE를 참고하세요.
+제3자 구성요소 고지와 폰트 라이선스는 licenses 폴더에 있습니다.
+
+한글 패치 배포: GiKakNo / OldManCraveGuitars-bit

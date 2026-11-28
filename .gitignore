@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+build/
+dist/
+work/
+*.iso
+*.xbe
+*.qcow2
+*.bin
+*.log
+*.pending

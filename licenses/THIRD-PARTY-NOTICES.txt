@@ -1,0 +1,25 @@
+auto modellista Xbox Korean Patcher v0.95
+
+Patcher source and build scripts: MIT; see ../LICENSE.
+The original game belongs to its respective rights holders.
+
+Xdelta 3.2.1 — Joshua MacDonald — Apache License 2.0.
+https://github.com/jmacd/xdelta/releases/tag/v3.2.1
+See xdelta3-LICENSE.txt and xdelta3-README.md.
+The bundled x64 decoder binary is identical to the official release.
+The official release also statically links liblzma (XZ 5.8.3, BSD Zero
+Clause License) and BLAKE3 1.8.5 (CC0 1.0 Universal option).
+See XZ-COPYING.txt, XZ-0BSD.txt and BLAKE3-CC0.txt.
+
+Python 3.13 — Python Software Foundation — see Python-LICENSE.txt.
+Tcl/Tk 8.6 — see Tcl-LICENSE.txt and Tk-LICENSE.txt.
+PyInstaller 6.22.3 — GPL with the bootloader exception — see
+PyInstaller-COPYING.txt. That exception permits distribution of the
+bundled application under its own license.
+The Microsoft Visual C runtime bundled with Python is redistributed
+as an unmodified dependency of the decoder and Python runtime.
+
+Font notices for the Korean patch data:
+NeoDunggeunmo — see NeoDunggeunmo-OFL.txt.
+Noto Sans KR — see NotoSansKR-OFL.txt.
+Jua — see Jua-OFL.txt.

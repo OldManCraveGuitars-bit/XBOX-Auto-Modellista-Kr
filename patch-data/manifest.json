@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "version": "0.95",
+  "game": "Auto Modellista (Xbox)",
+  "source": {
+    "filename": "Auto Modellista (USA, Japan) (En,Ja,Fr,De,Es,It).xiso.iso",
+    "size": 1615659008,
+    "sha256": "3643799a4218f6739c3c2223481036c8c496f2de49f2554efe37b37880ff299e"
+  },
+  "target": {
+    "filename": "Auto-Modellista-Kr-v0.95.xiso.iso",
+    "size": 1618542592,
+    "sha256": "dd38cf131af1ab5f0c0e6e0294d503e0695a2d36839af157896d1a25ddb261c3"
+  },
+  "patch": {
+    "path": "translation.xdelta",
+    "size": 9081192,
+    "sha256": "9d3c8b8d7baf744260dfc234096ad1d17cd7dcf130f357ab1b15be64e2e318d9"
+  },
+  "decoder": {
+    "path": "xdelta3.exe",
+    "size": 340480,
+    "sha256": "2081fb24a7b8a89d068b58e7d9353647d5fc1512a68bb6a37f71fc60ca84d943"
+  },
+  "runtime": {
+    "path": "vcruntime140.dll",
+    "size": 178616,
+    "sha256": "d1f4225df2cd877dbf130d5668a021dce3f94118455ff5ec952061c30afc9ce7"
+  }
+}
