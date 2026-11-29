@@ -1,0 +1,9 @@
+{
+  "success": true,
+  "version": "0.97",
+  "frozen": true,
+  "payload_verified": true,
+  "decoder_runs": true,
+  "source_sha256": "3643799a4218f6739c3c2223481036c8c496f2de49f2554efe37b37880ff299e",
+  "output_sha256": "d69ba1c2bb6ed1de6bc71d436d1b97fcf6c1f0662aca9e6cf13fbcbf5db88420"
+}

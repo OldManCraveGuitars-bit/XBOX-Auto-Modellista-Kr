@@ -1,16 +1,16 @@
 {
   "success": true,
-  "version": "0.965",
+  "version": "0.97",
   "frozen": true,
   "source_sha256": "3643799a4218f6739c3c2223481036c8c496f2de49f2554efe37b37880ff299e",
-  "output_sha256": "ae436154403c73861aae4611ea09606369a5199b96c791a82eb836dd06bb4ef9",
+  "output_sha256": "d69ba1c2bb6ed1de6bc71d436d1b97fcf6c1f0662aca9e6cf13fbcbf5db88420",
   "output_size": 1618804736,
   "source_preserved": true,
-  "completed_at": "2026-11-29T00:25:41.913170+00:00",
-  "exe_sha256": "78fc17720ccdeddda6c416357eea2b48ddaf564e570cfd0dc34ff08084d8216e",
-  "exe_size": 21280085,
+  "completed_at": "2026-11-29T14:40:21.951885+00:00",
+  "exe_sha256": "17fc490c48621a6e05ed88e1f97f323311916aee620d403efdb8bacd9dbfd48a",
+  "exe_size": 21284607,
   "independent_output_hash_verified": true,
   "independent_source_after_hash_verified": true,
-  "elapsed_seconds": 24.1,
+  "elapsed_seconds": 24.2,
   "output_unicode_path_verified": true
 }

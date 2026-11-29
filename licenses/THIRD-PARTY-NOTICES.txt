@@ -1,4 +1,4 @@
-auto modellista Xbox Korean Patcher v0.965
+auto modellista Xbox Korean Patcher v0.97
 
 Patcher source and build scripts: MIT; see ../LICENSE.
 The original game belongs to its respective rights holders.
