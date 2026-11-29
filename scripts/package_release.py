@@ -1,11 +1,11 @@
-"""Package an already built, verified v0.96 EXE and its documentation."""
+"""Package an already built, verified v0.965 EXE and its documentation."""
 import hashlib
 import json
 from pathlib import Path
 import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
-VERSION = '0.96'
+VERSION = '0.965'
 NAME = f'XBOX-Auto-Modellista-Kr-Patcher-v{VERSION}'
 
 def sha256(path):

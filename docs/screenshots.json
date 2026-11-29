@@ -1,5 +1,5 @@
 {
-  "current_version": "0.96",
+  "current_version": "0.965",
   "captured_date": "2026-11-29",
   "game_iso_sha256": "d1476d654ddb65d1edcd2e52c9f23dd649fe18fd8fb9079bc013de89f0555e12",
   "game_crop": [
@@ -88,18 +88,6 @@
       "game_iso_sha256": "dd38cf131af1ab5f0c0e6e0294d503e0695a2d36839af157896d1a25ddb261c3"
     },
     {
-      "path": "docs/images/patcher.png",
-      "version": "0.96",
-      "size": [
-        842,
-        652
-      ],
-      "sha256": "3d3d403a2506a8dbdd51e6d6a8e75e36d284fdd8f0fffe7149898ecd3e82fc57",
-      "kind": "Actual frozen EXE window; blank file fields",
-      "game_iso_sha256": null,
-      "exe_sha256": "4527af0651720f3767f8b7cde28ecd38bba02530fac96b2d3eee89f626967d44"
-    },
-    {
       "path": "docs/images/v096-load-prompt.png",
       "version": "0.96",
       "size": [
@@ -142,6 +130,44 @@
       "sha256": "93a52ce84910bcb9ff8ca3fd9e7b2cf83f63c252b16d8e438e0664e42b0e43fc",
       "kind": "Native texture/layer or mesh-UV software reconstruction; not gameplay capture",
       "game_iso_sha256": "d1476d654ddb65d1edcd2e52c9f23dd649fe18fd8fb9079bc013de89f0555e12"
+    },
+    {
+      "path": "docs/images/patcher-v096.png",
+      "version": "0.96",
+      "size": [
+        842,
+        652
+      ],
+      "sha256": "3d3d403a2506a8dbdd51e6d6a8e75e36d284fdd8f0fffe7149898ecd3e82fc57",
+      "kind": "Actual frozen EXE window; blank file fields",
+      "game_iso_sha256": null,
+      "exe_sha256": "4527af0651720f3767f8b7cde28ecd38bba02530fac96b2d3eee89f626967d44"
+    },
+    {
+      "path": "docs/images/patcher.png",
+      "version": "0.965",
+      "size": [
+        842,
+        652
+      ],
+      "sha256": "c9352c61d80a241f27247d6c293991167d56b429db298f231d9afecd4371d418",
+      "kind": "Actual v0.965 frozen EXE window; blank fields",
+      "game_iso_sha256": null,
+      "exe_sha256": "78fc17720ccdeddda6c416357eea2b48ddaf564e570cfd0dc34ff08084d8216e"
+    },
+    {
+      "path": "docs/images/v0965-native-uv.png",
+      "version": "0.965",
+      "size": [
+        1000,
+        445
+      ],
+      "sha256": "dfd48fc0502fd9f5f6fe7659fc03431961b0548285a1763249947871e1307d32",
+      "kind": "Native mesh and bilinear UV reconstruction; not runtime screenshot",
+      "game_iso_sha256": "ae436154403c73861aae4611ea09606369a5199b96c791a82eb836dd06bb4ef9"
     }
-  ]
+  ],
+  "release_iso_sha256": "ae436154403c73861aae4611ea09606369a5199b96c791a82eb836dd06bb4ef9",
+  "reference_game_captures_retained_from_v096": true,
+  "note": "Per-image versions are authoritative; v0.96 captures were not recaptured as v0.965."
 }

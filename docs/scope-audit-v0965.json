@@ -1,0 +1,693 @@
+{
+  "passed": true,
+  "version": "0.965",
+  "disc_files": 514,
+  "changed_disc_files": [
+    "src/afs/afs01_xj.afs",
+    "src/afs/afs01_xp.afs",
+    "src/afs/afs01_xu.afs"
+  ],
+  "unchanged_disc_files": 511,
+  "changed_members": {
+    "xu": [
+      "demo60_xu.bin",
+      "demo64_xu.bin"
+    ],
+    "xj": [
+      "demo60_xj.bin",
+      "demo64_xj.bin"
+    ],
+    "xp": [
+      "demo60_xp.bin",
+      "demo64_xp.bin"
+    ]
+  },
+  "modified_model_copies": 6,
+  "xbe_sha256": "7aee2c109b9e105c066f78374b270e4a409fbce4c958868269e47dc8e243123b",
+  "executable_fonts_and_non_ui_files_identical_to_v096": true,
+  "model_scope_checks": [
+    {
+      "member": "demo60_xu.bin",
+      "changed_texture": 5,
+      "allowed_pixel_band": [
+        160,
+        39,
+        96,
+        41
+      ],
+      "changed_geometry": "World caption Y only",
+      "palettes_uv_materials_headers_and_other_bytes_identical": true,
+      "decoded_size": 713536,
+      "sha256": "e15b73b8016fb16a0da06201267d76f50e4b98f17d855cb6c38b976ea4ec3ba9"
+    },
+    {
+      "member": "demo64_xu.bin",
+      "changed_texture": 4,
+      "allowed_pixel_band": [
+        0,
+        64,
+        128,
+        16
+      ],
+      "changed_geometry": null,
+      "palettes_uv_materials_headers_and_other_bytes_identical": true,
+      "decoded_size": 1042752,
+      "sha256": "47656f74bfa0ce3d7cc11fd3dd0e5c02cfdb8dea4136fe52ebb6b1246142e2df"
+    },
+    {
+      "member": "demo60_xj.bin",
+      "changed_texture": 5,
+      "allowed_pixel_band": [
+        160,
+        39,
+        96,
+        41
+      ],
+      "changed_geometry": "World caption Y only",
+      "palettes_uv_materials_headers_and_other_bytes_identical": true,
+      "decoded_size": 713536,
+      "sha256": "6d43ce9f5fc461fbbfcb470fae6e7a03fccc14ce484d341e52f7ce7e3bdf4b19"
+    },
+    {
+      "member": "demo64_xj.bin",
+      "changed_texture": 4,
+      "allowed_pixel_band": [
+        0,
+        64,
+        128,
+        16
+      ],
+      "changed_geometry": null,
+      "palettes_uv_materials_headers_and_other_bytes_identical": true,
+      "decoded_size": 1042944,
+      "sha256": "1406fbac0fe2b54e8baade32162daa3a7c8a3fdfd01083bfae3611c87f0b3e2d"
+    },
+    {
+      "member": "demo60_xp.bin",
+      "changed_texture": 5,
+      "allowed_pixel_band": [
+        160,
+        39,
+        96,
+        41
+      ],
+      "changed_geometry": "World caption Y only",
+      "palettes_uv_materials_headers_and_other_bytes_identical": true,
+      "decoded_size": 713536,
+      "sha256": "e15b73b8016fb16a0da06201267d76f50e4b98f17d855cb6c38b976ea4ec3ba9"
+    },
+    {
+      "member": "demo64_xp.bin",
+      "changed_texture": 4,
+      "allowed_pixel_band": [
+        0,
+        64,
+        128,
+        16
+      ],
+      "changed_geometry": null,
+      "palettes_uv_materials_headers_and_other_bytes_identical": true,
+      "decoded_size": 1042752,
+      "sha256": "47656f74bfa0ce3d7cc11fd3dd0e5c02cfdb8dea4136fe52ebb6b1246142e2df"
+    }
+  ],
+  "native_uv": [
+    {
+      "member": "demo60_xu.bin",
+      "text": "전 세계",
+      "font": "Noto Sans KR Medium",
+      "font_size": 15,
+      "glyph_bounds": [
+        42.75,
+        13.75
+      ],
+      "before": {
+        "mesh": 171,
+        "uv": [
+          [
+            167.06289672851562,
+            40.003997802734375
+          ],
+          [
+            243.9379119873047,
+            57.98030090332031
+          ]
+        ],
+        "all_soft_ink_inside": false,
+        "ink_pixels": 484,
+        "visible_ink_fraction": 0.991736,
+        "ink_bounds": [
+          192.5,
+          40.5,
+          240.5,
+          59.5
+        ],
+        "center_measurement": "bounds of visible strokes with alpha >= 16/255; all alpha > 0 checked for clipping separately",
+        "center_error_texels": [
+          9.9996,
+          1.0079
+        ]
+      },
+      "after": {
+        "mesh": 171,
+        "uv": [
+          [
+            167.06289672851562,
+            40.003997802734375
+          ],
+          [
+            243.9379119873047,
+            57.98030090332031
+          ]
+        ],
+        "all_soft_ink_inside": true,
+        "ink_pixels": 411,
+        "visible_ink_fraction": 1.0,
+        "ink_bounds": [
+          182.5,
+          40.5,
+          226.5,
+          57.5
+        ],
+        "center_measurement": "bounds of visible strokes with alpha >= 16/255; all alpha > 0 checked for clipping separately",
+        "center_error_texels": [
+          -0.0004,
+          0.0079
+        ]
+      }
+    },
+    {
+      "member": "demo60_xu.bin",
+      "text": "미국",
+      "font": "Noto Sans KR Medium",
+      "font_size": 15,
+      "glyph_bounds": [
+        25.75,
+        13.75
+      ],
+      "before": {
+        "mesh": 166,
+        "uv": [
+          [
+            167.06289672851562,
+            60.999237060546875
+          ],
+          [
+            243.9379119873047,
+            78.97554016113281
+          ]
+        ],
+        "all_soft_ink_inside": false,
+        "ink_pixels": 295,
+        "visible_ink_fraction": 0.986441,
+        "ink_bounds": [
+          200.5,
+          60.5,
+          230.5,
+          79.5
+        ],
+        "center_measurement": "bounds of visible strokes with alpha >= 16/255; all alpha > 0 checked for clipping separately",
+        "center_error_texels": [
+          10.9996,
+          0.0126
+        ]
+      },
+      "after": {
+        "mesh": 166,
+        "uv": [
+          [
+            167.06289672851562,
+            60.999237060546875
+          ],
+          [
+            243.9379119873047,
+            78.97554016113281
+          ]
+        ],
+        "all_soft_ink_inside": true,
+        "ink_pixels": 269,
+        "visible_ink_fraction": 1.0,
+        "ink_bounds": [
+          190.5,
+          61.5,
+          218.5,
+          76.5
+        ],
+        "center_measurement": "bounds of visible strokes with alpha >= 16/255; all alpha > 0 checked for clipping separately",
+        "center_error_texels": [
+          -0.0004,
+          -0.4874
+        ]
+      }
+    },
+    {
+      "member": "demo64_xu.bin",
+      "text": "제한 시간",
+      "font": "Noto Sans KR Medium",
+      "font_size": 13,
+      "glyph_bounds": [
+        51.0,
+        12.0
+      ],
+      "before": {
+        "mesh": 18,
+        "uv": [
+          [
+            0.5,
+            64.5
+          ],
+          [
+            83.5,
+            79.5
+          ]
+        ],
+        "all_soft_ink_inside": false,
+        "ink_pixels": 400,
+        "visible_ink_fraction": 0.8825,
+        "ink_bounds": [
+          38.5,
+          64.5,
+          89.5,
+          79.5
+        ],
+        "center_measurement": "bounds of visible strokes with alpha >= 16/255; all alpha > 0 checked for clipping separately",
+        "center_error_texels": [
+          22.5,
+          0.5
+        ]
+      },
+      "after": {
+        "mesh": 18,
+        "uv": [
+          [
+            0.5,
+            64.5
+          ],
+          [
+            83.5,
+            79.5
+          ]
+        ],
+        "all_soft_ink_inside": true,
+        "ink_pixels": 400,
+        "visible_ink_fraction": 1.0,
+        "ink_bounds": [
+          16.5,
+          64.5,
+          67.5,
+          79.5
+        ],
+        "center_measurement": "bounds of visible strokes with alpha >= 16/255; all alpha > 0 checked for clipping separately",
+        "center_error_texels": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    {
+      "member": "demo60_xj.bin",
+      "text": "전 세계",
+      "font": "Noto Sans KR Medium",
+      "font_size": 15,
+      "glyph_bounds": [
+        42.75,
+        13.75
+      ],
+      "before": {
+        "mesh": 171,
+        "uv": [
+          [
+            167.06289672851562,
+            40.003997802734375
+          ],
+          [
+            243.9379119873047,
+            57.98030090332031
+          ]
+        ],
+        "all_soft_ink_inside": false,
+        "ink_pixels": 484,
+        "visible_ink_fraction": 0.991736,
+        "ink_bounds": [
+          192.5,
+          40.5,
+          240.5,
+          59.5
+        ],
+        "center_measurement": "bounds of visible strokes with alpha >= 16/255; all alpha > 0 checked for clipping separately",
+        "center_error_texels": [
+          9.9996,
+          1.0079
+        ]
+      },
+      "after": {
+        "mesh": 171,
+        "uv": [
+          [
+            167.06289672851562,
+            40.003997802734375
+          ],
+          [
+            243.9379119873047,
+            57.98030090332031
+          ]
+        ],
+        "all_soft_ink_inside": true,
+        "ink_pixels": 411,
+        "visible_ink_fraction": 1.0,
+        "ink_bounds": [
+          182.5,
+          40.5,
+          226.5,
+          57.5
+        ],
+        "center_measurement": "bounds of visible strokes with alpha >= 16/255; all alpha > 0 checked for clipping separately",
+        "center_error_texels": [
+          -0.0004,
+          0.0079
+        ]
+      }
+    },
+    {
+      "member": "demo60_xj.bin",
+      "text": "미국",
+      "font": "Noto Sans KR Medium",
+      "font_size": 15,
+      "glyph_bounds": [
+        25.75,
+        13.75
+      ],
+      "before": {
+        "mesh": 166,
+        "uv": [
+          [
+            167.06289672851562,
+            60.999237060546875
+          ],
+          [
+            243.9379119873047,
+            78.97554016113281
+          ]
+        ],
+        "all_soft_ink_inside": false,
+        "ink_pixels": 295,
+        "visible_ink_fraction": 0.986441,
+        "ink_bounds": [
+          200.5,
+          60.5,
+          230.5,
+          79.5
+        ],
+        "center_measurement": "bounds of visible strokes with alpha >= 16/255; all alpha > 0 checked for clipping separately",
+        "center_error_texels": [
+          10.9996,
+          0.0126
+        ]
+      },
+      "after": {
+        "mesh": 166,
+        "uv": [
+          [
+            167.06289672851562,
+            60.999237060546875
+          ],
+          [
+            243.9379119873047,
+            78.97554016113281
+          ]
+        ],
+        "all_soft_ink_inside": true,
+        "ink_pixels": 269,
+        "visible_ink_fraction": 1.0,
+        "ink_bounds": [
+          190.5,
+          61.5,
+          218.5,
+          76.5
+        ],
+        "center_measurement": "bounds of visible strokes with alpha >= 16/255; all alpha > 0 checked for clipping separately",
+        "center_error_texels": [
+          -0.0004,
+          -0.4874
+        ]
+      }
+    },
+    {
+      "member": "demo64_xj.bin",
+      "text": "제한 시간",
+      "font": "Noto Sans KR Medium",
+      "font_size": 13,
+      "glyph_bounds": [
+        51.0,
+        12.0
+      ],
+      "before": {
+        "mesh": 18,
+        "uv": [
+          [
+            0.5,
+            64.5
+          ],
+          [
+            83.5,
+            79.5
+          ]
+        ],
+        "all_soft_ink_inside": false,
+        "ink_pixels": 400,
+        "visible_ink_fraction": 0.8825,
+        "ink_bounds": [
+          38.5,
+          64.5,
+          89.5,
+          79.5
+        ],
+        "center_measurement": "bounds of visible strokes with alpha >= 16/255; all alpha > 0 checked for clipping separately",
+        "center_error_texels": [
+          22.5,
+          0.5
+        ]
+      },
+      "after": {
+        "mesh": 18,
+        "uv": [
+          [
+            0.5,
+            64.5
+          ],
+          [
+            83.5,
+            79.5
+          ]
+        ],
+        "all_soft_ink_inside": true,
+        "ink_pixels": 400,
+        "visible_ink_fraction": 1.0,
+        "ink_bounds": [
+          16.5,
+          64.5,
+          67.5,
+          79.5
+        ],
+        "center_measurement": "bounds of visible strokes with alpha >= 16/255; all alpha > 0 checked for clipping separately",
+        "center_error_texels": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    {
+      "member": "demo60_xp.bin",
+      "text": "전 세계",
+      "font": "Noto Sans KR Medium",
+      "font_size": 15,
+      "glyph_bounds": [
+        42.75,
+        13.75
+      ],
+      "before": {
+        "mesh": 171,
+        "uv": [
+          [
+            167.06289672851562,
+            40.003997802734375
+          ],
+          [
+            243.9379119873047,
+            57.98030090332031
+          ]
+        ],
+        "all_soft_ink_inside": false,
+        "ink_pixels": 484,
+        "visible_ink_fraction": 0.991736,
+        "ink_bounds": [
+          192.5,
+          40.5,
+          240.5,
+          59.5
+        ],
+        "center_measurement": "bounds of visible strokes with alpha >= 16/255; all alpha > 0 checked for clipping separately",
+        "center_error_texels": [
+          9.9996,
+          1.0079
+        ]
+      },
+      "after": {
+        "mesh": 171,
+        "uv": [
+          [
+            167.06289672851562,
+            40.003997802734375
+          ],
+          [
+            243.9379119873047,
+            57.98030090332031
+          ]
+        ],
+        "all_soft_ink_inside": true,
+        "ink_pixels": 411,
+        "visible_ink_fraction": 1.0,
+        "ink_bounds": [
+          182.5,
+          40.5,
+          226.5,
+          57.5
+        ],
+        "center_measurement": "bounds of visible strokes with alpha >= 16/255; all alpha > 0 checked for clipping separately",
+        "center_error_texels": [
+          -0.0004,
+          0.0079
+        ]
+      }
+    },
+    {
+      "member": "demo60_xp.bin",
+      "text": "미국",
+      "font": "Noto Sans KR Medium",
+      "font_size": 15,
+      "glyph_bounds": [
+        25.75,
+        13.75
+      ],
+      "before": {
+        "mesh": 166,
+        "uv": [
+          [
+            167.06289672851562,
+            60.999237060546875
+          ],
+          [
+            243.9379119873047,
+            78.97554016113281
+          ]
+        ],
+        "all_soft_ink_inside": false,
+        "ink_pixels": 295,
+        "visible_ink_fraction": 0.986441,
+        "ink_bounds": [
+          200.5,
+          60.5,
+          230.5,
+          79.5
+        ],
+        "center_measurement": "bounds of visible strokes with alpha >= 16/255; all alpha > 0 checked for clipping separately",
+        "center_error_texels": [
+          10.9996,
+          0.0126
+        ]
+      },
+      "after": {
+        "mesh": 166,
+        "uv": [
+          [
+            167.06289672851562,
+            60.999237060546875
+          ],
+          [
+            243.9379119873047,
+            78.97554016113281
+          ]
+        ],
+        "all_soft_ink_inside": true,
+        "ink_pixels": 269,
+        "visible_ink_fraction": 1.0,
+        "ink_bounds": [
+          190.5,
+          61.5,
+          218.5,
+          76.5
+        ],
+        "center_measurement": "bounds of visible strokes with alpha >= 16/255; all alpha > 0 checked for clipping separately",
+        "center_error_texels": [
+          -0.0004,
+          -0.4874
+        ]
+      }
+    },
+    {
+      "member": "demo64_xp.bin",
+      "text": "제한 시간",
+      "font": "Noto Sans KR Medium",
+      "font_size": 13,
+      "glyph_bounds": [
+        51.0,
+        12.0
+      ],
+      "before": {
+        "mesh": 18,
+        "uv": [
+          [
+            0.5,
+            64.5
+          ],
+          [
+            83.5,
+            79.5
+          ]
+        ],
+        "all_soft_ink_inside": false,
+        "ink_pixels": 400,
+        "visible_ink_fraction": 0.8825,
+        "ink_bounds": [
+          38.5,
+          64.5,
+          89.5,
+          79.5
+        ],
+        "center_measurement": "bounds of visible strokes with alpha >= 16/255; all alpha > 0 checked for clipping separately",
+        "center_error_texels": [
+          22.5,
+          0.5
+        ]
+      },
+      "after": {
+        "mesh": 18,
+        "uv": [
+          [
+            0.5,
+            64.5
+          ],
+          [
+            83.5,
+            79.5
+          ]
+        ],
+        "all_soft_ink_inside": true,
+        "ink_pixels": 400,
+        "visible_ink_fraction": 1.0,
+        "ink_bounds": [
+          16.5,
+          64.5,
+          67.5,
+          79.5
+        ],
+        "center_measurement": "bounds of visible strokes with alpha >= 16/255; all alpha > 0 checked for clipping separately",
+        "center_error_texels": [
+          0.5,
+          0.5
+        ]
+      }
+    }
+  ],
+  "audit_limit": "Packed pixels, byte comparisons and native UV reconstruction; no physical console or online runtime test."
+}
