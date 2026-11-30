@@ -14,7 +14,7 @@ import tempfile
 import threading
 import time
 
-VERSION = '0.97'
+VERSION = '0.971'
 TITLE = '아우토 모델리스타 Xbox 한글 패처'
 
 class PatchError(Exception):

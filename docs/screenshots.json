@@ -1,5 +1,5 @@
 {
-  "current_version": "0.97",
+  "current_version": "0.971",
   "captured_date": "2026-11-29",
   "game_iso_sha256": "d1476d654ddb65d1edcd2e52c9f23dd649fe18fd8fb9079bc013de89f0555e12",
   "game_crop": [
@@ -167,18 +167,6 @@
       "exe_sha256": "78fc17720ccdeddda6c416357eea2b48ddaf564e570cfd0dc34ff08084d8216e"
     },
     {
-      "path": "docs/images/patcher.png",
-      "version": "0.97",
-      "size": [
-        842,
-        652
-      ],
-      "sha256": "e76cd4cab8e7d1557630c2718d8f63791376351f86b7273bd6bf8924993974f6",
-      "kind": "Actual v0.97 frozen EXE window; blank fields",
-      "game_iso_sha256": null,
-      "exe_sha256": "17fc490c48621a6e05ed88e1f97f323311916aee620d403efdb8bacd9dbfd48a"
-    },
-    {
       "path": "docs/images/v097-warmup.png",
       "version": "0.97",
       "size": [
@@ -199,9 +187,44 @@
       "sha256": "a097c342651ff55d0532a1ab3adf4f560df9b94d56ccf555e1f96218b3091a8e",
       "kind": "Original/native frame geometry reconstruction; preserved silhouette, separated depth; not runtime screenshot",
       "game_iso_sha256": "d69ba1c2bb6ed1de6bc71d436d1b97fcf6c1f0662aca9e6cf13fbcbf5db88420"
+    },
+    {
+      "path": "docs/images/patcher-v097.png",
+      "version": "0.97",
+      "size": [
+        842,
+        652
+      ],
+      "sha256": "e76cd4cab8e7d1557630c2718d8f63791376351f86b7273bd6bf8924993974f6",
+      "kind": "Actual v0.97 frozen EXE window; blank fields",
+      "game_iso_sha256": null,
+      "exe_sha256": "17fc490c48621a6e05ed88e1f97f323311916aee620d403efdb8bacd9dbfd48a"
+    },
+    {
+      "path": "docs/images/patcher.png",
+      "version": "0.971",
+      "size": [
+        842,
+        652
+      ],
+      "sha256": "a660c1ff34b2c4eb323fb7de2b3777eccc8d7e743ae09c5f8d3469a6be4d9b04",
+      "kind": "Actual v0.971 frozen EXE window; blank fields",
+      "game_iso_sha256": null,
+      "exe_sha256": "c5a50fb1555ea855cf9265571d6af7048f434698b78491682fa6467a2a2525de"
+    },
+    {
+      "path": "docs/images/v0971-trophy-restoration.png",
+      "version": "0.971",
+      "size": [
+        1332,
+        405
+      ],
+      "sha256": "2e459b68c196de6d9f5ba9b3b92d576bbb90d2fca7f24938af288e772e51bbe9",
+      "kind": "Original/v0.97/v0.971 native atlas extraction enlarged 4x; not runtime screenshot",
+      "game_iso_sha256": "b9ad3397f6cbeda7e1efb8c73ee945d12590dee412aeab005e6b7daebbe86adb"
     }
   ],
-  "release_iso_sha256": "d69ba1c2bb6ed1de6bc71d436d1b97fcf6c1f0662aca9e6cf13fbcbf5db88420",
+  "release_iso_sha256": "b9ad3397f6cbeda7e1efb8c73ee945d12590dee412aeab005e6b7daebbe86adb",
   "reference_game_captures_retained_from_v096": true,
-  "note": "Per-image versions are authoritative. Older game captures are reference images, not v0.97 captures."
+  "note": "Per-image versions are authoritative. Earlier game captures are references, not v0.971 captures."
 }

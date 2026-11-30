@@ -1,11 +1,11 @@
-"""Package an already built, verified v0.97 EXE and its documentation."""
+"""Package an already built, verified v0.971 EXE and its documentation."""
 import hashlib
 import json
 from pathlib import Path
 import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
-VERSION = '0.97'
+VERSION = '0.971'
 NAME = f'XBOX-Auto-Modellista-Kr-Patcher-v{VERSION}'
 
 def sha256(path):
@@ -23,7 +23,7 @@ def main():
     with zipfile.ZipFile(archive, 'w', compression=zipfile.ZIP_DEFLATED, compresslevel=9) as bundle:
         for path in files:
             name = path.name if path == exe else path.relative_to(ROOT).as_posix()
-            entry = zipfile.ZipInfo(name, date_time=(2026, 11, 29, 0, 0, 0))
+            entry = zipfile.ZipInfo(name, date_time=(2026, 11, 30, 0, 0, 0))
             entry.compress_type = zipfile.ZIP_DEFLATED
             entry.external_attr = 0o644 << 16
             bundle.writestr(entry, path.read_bytes())
